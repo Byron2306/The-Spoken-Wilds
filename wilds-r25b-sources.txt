@@ -1,0 +1,17 @@
+R25B SIGNA ANTIQUA — historical sign provenance
+45 signs across 9 playable cultural groups, with source URLs in the corpus.
+Game spell mapping, guided trace order, directional cues and timing are original game design, not reconstructed rituals.
+Cuneiform, Old Persian, Brahmi outlines are generated from the installed Noto Sans fonts (SIL OFL 1.1; see accompanying license); these are standardized digital forms, not facsimiles of inscriptions.
+Celtic: Ogham belongs to the early Irish writing tradition, later than Boudicca. Horizontal normalized forms, not a reconstructed Brittonic alphabet.
+Greek: normalized capitals, not a particular inscription.
+Norse: Younger Futhark/shared Viking-period letterforms.
+Egyptian: independently simplified line drawings of identified signs, not full hieroglyphic phrases.
+Chinese: normalized forms of historically attested characters, NOT exact oracle bone or Qin seal-script shapes. Source chart illustrates scripts through time.
+Mexica: independently drawn schematic motifs based on scholarly descriptions of Codex Mendoza glyphs (c.1541), not copied manuscript images. This manuscript reflects Indigenous writing traditions in the early colonial period.
+No Cherokee research or reserved roster entries altered.
+Cuneiform readings: https://oracc.museum.upenn.edu/saao/saa03/P334929
+https://oracc.museum.upenn.edu/ribo/Q005425?lang=en
+Viking age: https://en.natmus.dk/fileadmin/user_upload/Editor/natmus/prinsens_pale/guides_og_foldere/The_National_Museum_of_Denmark_Children_s_guide_2015.pdf
+Ogham context: https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-8/
+Brahmi context: https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-14/
+Old Persian context: https://unicode.org/versions/Unicode18.0.0/core-spec/chapter-11/

@@ -1,0 +1,7 @@
+#sigilPanel{width:min(500px,calc(100vw - 24px))}
+#sigilCanvas{width:min(255px,55%)}
+#sigilMeaning,#sigilProgress{color:#d7dfd9;font-size:12px;line-height:1.25}
+#sigilSource{color:#e9be70;font-size:11px}
+#sigilNote{font-size:10px;line-height:1.25}
+@media(pointer:coarse),(max-width:700px){#sigilPanel{width:min(410px,calc(100vw - 12px))}#sigilCanvas{width:min(190px,50%)}.sigil-info{gap:5px}#sigilMeaning,#sigilProgress{font-size:10px}}
+@media(pointer:coarse) and (orientation:landscape) and (max-height:550px){#sigilPanel{width:min(430px,53vw)}#sigilCanvas{width:min(170px,49%)}}

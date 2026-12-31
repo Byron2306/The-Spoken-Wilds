@@ -1,0 +1,42 @@
+#sigilPanel{position:fixed;z-index:30;right:12px;bottom:12px;width:min(400px,calc(100vw - 24px));padding:12px;background:#101b24f5;border:1px solid #c6a269;box-shadow:0 8px 24px #0009;border-radius:8px;font:13px system-ui;max-height:calc(100dvh - 24px);overflow:auto}
+.sigil-head{display:flex;align-items:center;justify-content:space-between;gap:8px}.sigil-head h2{margin:2px 0 8px;font:700 19px Georgia;color:#f8d797}.sigil-head small{font-size:10px;letter-spacing:.12em;color:#c4b08a}
+#closeSigils{font-size:20px;min-width:36px;padding:3px 8px}
+#sigilChoices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-bottom:8px}#sigilChoices button{padding:6px 3px;min-height:34px;font-size:11px}
+.sigil-body{display:flex;align-items:flex-start;gap:10px}#sigilCanvas{width:min(220px,60%);height:auto;aspect-ratio:1;touch-action:none;border:1px solid #5b6f72;display:block;flex:none}
+.sigil-info{display:flex;flex-direction:column;gap:9px;min-width:0;font-size:12px}.sigil-info small{color:#b8c1bf;line-height:1.3}.sigil-info button{min-height:36px}.sigil-info strong{color:#f3ca75}
+body.touch-forced #touch{display:flex!important}#touch button{touch-action:none;user-select:none;-webkit-user-select:none}
+@media(pointer:coarse),(max-width:700px){
+ body:has(#battleScreen:not([hidden])) header{display:none}
+ body:has(#battleScreen:not([hidden])) footer{display:none}
+ #battleScreen:not([hidden]){min-height:100dvh}
+ #battleWrap{width:100%;margin:auto}
+ #touch{display:flex!important;gap:6px;padding:8px 5px;justify-content:space-between}
+ #touch .touch-group{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;width:48%}
+ #touch button{padding:3px 1px;min-height:44px;font:700 11px system-ui;white-space:normal}
+ #touch .touch-group:first-child button{font-size:13px}
+ .control-bar{justify-content:space-between;gap:5px;padding:4px 5px;width:100%;display:flex!important}.control-bar>div:first-child{display:none}.control-bar>div:last-child{display:flex;flex-wrap:wrap;gap:4px;width:100%}.control-bar button{padding:5px;min-height:34px;flex:1}
+ #touchMode,#openSymbols{display:none}.keystrip{display:none!important}
+ #battleScreen details{padding:5px}
+ #sigilPanel{right:6px;bottom:6px;width:min(360px,calc(100vw - 12px));padding:9px;max-height:calc(100dvh - 12px)}
+ #sigilCanvas{width:min(190px,58%)}.sigil-info{font-size:11px}
+ html:fullscreen body:has(#battleScreen:not([hidden])) #battleScreen{height:auto;display:block}
+ html:fullscreen body:has(#battleScreen:not([hidden])) #battleWrap{width:100%;margin:auto}
+}
+@media(pointer:coarse) and (orientation:landscape) and (max-height:550px){
+ #battleScreen:not([hidden]),html:fullscreen body:has(#battleScreen:not([hidden])) #battleScreen{display:grid!important;grid-template-columns:minmax(92px,15vw) minmax(0,1fr) minmax(110px,19vw);grid-template-rows:minmax(0,1fr) auto;align-items:center;gap:3px;height:100dvh;min-height:0;overflow:hidden;padding:0 3px}
+ #battleWrap,html:fullscreen body:has(#battleScreen:not([hidden])) #battleWrap{grid-column:2;grid-row:1;width:min(100%,calc((100dvh - 45px)*16/9));min-width:0;margin:auto}
+ #touch{display:contents!important}#touch .touch-group{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px;align-content:center}
+ #touch .touch-group:first-child{grid-column:1;grid-row:1}#touch .touch-group:last-child{grid-column:3;grid-row:1}
+ #touch button{min-height:34px;height:clamp(34px,10dvh,49px);font-size:10px}
+ .control-bar{grid-column:2;grid-row:2;min-width:0}
+ #battleScreen details,#trainingTools:not([hidden]){display:none!important}
+ #sigilPanel{width:min(330px,43vw);right:3px;bottom:3px;max-height:calc(100dvh - 6px)}
+ #sigilCanvas{width:min(165px,58%)}#sigilChoices button{min-height:31px}
+}
+@media(pointer:coarse) and (orientation:landscape) and (max-height:550px){
+ #battleScreen:has(#trainingTools:not([hidden])){grid-template-rows:minmax(0,1fr) auto auto}
+ #battleScreen #trainingTools:not([hidden]){display:flex!important;grid-column:1/-1;grid-row:3;gap:5px;align-items:center;justify-content:center;padding:2px;font-size:10px}
+ #trainingTools button,#trainingTools select{min-height:28px;font-size:10px;padding:3px 5px}
+ #trainingReadout{display:none}
+ #battleScreen:has(#trainingTools:not([hidden])) #battleWrap{width:min(100%,calc((100dvh - 78px)*16/9))}
+}

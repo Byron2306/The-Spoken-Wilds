@@ -1,0 +1,9 @@
+#mythHUD{position:absolute;right:2%;bottom:8.7%;z-index:4;display:flex;flex-direction:column;gap:4px;align-items:flex-end;pointer-events:none;max-width:45%;font:600 clamp(8px,.92vw,13px) system-ui;color:#b9bfc7}
+#mythHUD span{padding:4px 8px;border-right:3px solid #646975;background:#101725e8;max-width:100%;text-align:right;overflow-wrap:anywhere}
+#mythHUD span.ready{color:#ffe4a5;border-color:#eac36a;background:#292315e8}
+#routeHint{max-width:50%}
+#mythList{padding:10px 12px;border-left:2px solid #cfaa65;background:#191d27;margin:8px 0;color:#e9d8b6}
+#mythList h3{font-size:14px;color:#fbd28a;margin:6px 0}
+#mythList p,.myth-pick{font-size:12px;line-height:1.4;margin:4px 0}
+.myth-pick{color:#efd29a}
+@media(max-width:600px){#mythHUD{font-size:8px;gap:2px}#mythHUD span{padding:2px 4px}}

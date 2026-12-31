@@ -1,0 +1,2728 @@
+{
+  "release": "VOX MAGNA R0.26",
+  "bank": {
+    "3": [
+      {
+        "event": "select",
+        "text": "The open road awaits.",
+        "file": "vox-magna-assets/Epona/select.mp3",
+        "duration": 4.75,
+        "sha256": "90357e73968d87831f73d08e60adf7f31f8648059d1ff05cba21f8ee92ee753d"
+      },
+      {
+        "event": "intro",
+        "text": "Hear the thunder of my steeds!",
+        "file": "vox-magna-assets/Epona/intro.mp3",
+        "duration": 4.15,
+        "sha256": "6d1af2b78b4501a052130467e2f2cc76949eb631ca9afac1a13e284934b18e58"
+      },
+      {
+        "event": "rival_1",
+        "text": "Odin, shall we race to the horizon?",
+        "file": "vox-magna-assets/Epona/rival_1.mp3",
+        "duration": 4.4,
+        "sha256": "6d70915a94f250f45e011550d34586faa16d0ae26baca72faf765ba77e3b09f1",
+        "opponent": 18
+      },
+      {
+        "event": "rival_2",
+        "text": "Wukong, try keeping up with a real gallop.",
+        "file": "vox-magna-assets/Epona/rival_2.mp3",
+        "duration": 4.4,
+        "sha256": "ed0cb2d439191613f91b9b499ef79bfd0e0172936db36f5cba75e4872031d100",
+        "opponent": 29
+      },
+      {
+        "event": "light_attack",
+        "text": "Onward!",
+        "file": "vox-magna-assets/Epona/light_attack.mp3",
+        "duration": 4.45,
+        "sha256": "a858ef8150e7afe100dd1516dbdc47b679dcbc8e25eae54ffa207a0ae4e60c1b"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Ride with me!",
+        "file": "vox-magna-assets/Epona/heavy_attack.mp3",
+        "duration": 4.75,
+        "sha256": "7e93248388c32d23436481a0ecb9abc25bb7daa92978f07dbc376954f2eed4a5"
+      },
+      {
+        "event": "guard",
+        "text": "Stand firm.",
+        "file": "vox-magna-assets/Epona/guard.mp3",
+        "duration": 3.7,
+        "sha256": "d5240d37516066814644032beed214f8839fb80c312d1da3a914857a8be07434"
+      },
+      {
+        "event": "hurt",
+        "text": "Ah!",
+        "file": "vox-magna-assets/Epona/hurt.mp3",
+        "duration": 4.15,
+        "sha256": "ff337926784a9ee58d2940f11cc9ed16aa383762dbf87312fabc3f7dbecc5364"
+      },
+      {
+        "event": "special",
+        "text": "Galloping spirit!",
+        "file": "vox-magna-assets/Epona/special.mp3",
+        "duration": 3.9,
+        "sha256": "ddda6fc0fedf69b23da4a11fe4ee1ce8514d56bc163646b9a7b07edb34338dcc"
+      },
+      {
+        "event": "ultimate",
+        "text": "Run free, my steeds! Let the earth awaken!",
+        "file": "vox-magna-assets/Epona/ultimate.mp3",
+        "duration": 4.75,
+        "sha256": "cb605832cdf2efe02113e01061b06398bae2c10e7377fee620d261632999a91b"
+      },
+      {
+        "event": "victory",
+        "text": "Swifter than the wind.",
+        "file": "vox-magna-assets/Epona/victory.mp3",
+        "duration": 4.55,
+        "sha256": "bed2626dc7d84300d816e251de0b278578d119075e26754f88bba10503f9cbd5"
+      },
+      {
+        "event": "defeat",
+        "text": "I will ride again.",
+        "file": "vox-magna-assets/Epona/defeat.mp3",
+        "duration": 4.5,
+        "sha256": "fba2600a3d72cdc55934a447c108cdf66aa8a897a2e2f41a40b76f1ab4b1215e"
+      }
+    ],
+    "18": [
+      {
+        "event": "select",
+        "text": "The Allfather answers.",
+        "file": "vox-magna-assets/Odin/select.mp3",
+        "duration": 4.1,
+        "sha256": "b2dff34bc9ce4af44ef6233663ea4c1292579db375c0666777cfe01698e5fecc"
+      },
+      {
+        "event": "intro",
+        "text": "What price will you pay for wisdom?",
+        "file": "vox-magna-assets/Odin/intro.mp3",
+        "duration": 4.45,
+        "sha256": "60c9c314bdbc4d1596cc50cdf60ed0f20e90d129b9b89059d5bdf005a348999d"
+      },
+      {
+        "event": "rival_1",
+        "text": "Epona, even the wind tires before Sleipnir.",
+        "file": "vox-magna-assets/Odin/rival_1.mp3",
+        "duration": 4.6,
+        "sha256": "49abcb93193f6b74041433cf1b966b2dc55533cf09f95e747b1f8c373d53b737",
+        "opponent": 3
+      },
+      {
+        "event": "rival_2",
+        "text": "Ahriman, shadows tell me what you conceal.",
+        "file": "vox-magna-assets/Odin/rival_2.mp3",
+        "duration": 4.65,
+        "sha256": "79b76c6c9eb430ac3bfbd37ed6e825f79eb09ac69880a4d7505bbd8daf84a9c8",
+        "opponent": 23
+      },
+      {
+        "event": "light_attack",
+        "text": "Gungnir!",
+        "file": "vox-magna-assets/Odin/light_attack.mp3",
+        "duration": 3.75,
+        "sha256": "b7c72062602b1661778e4829c35386200f6621f3d8837654bed32bbf7cc92b82"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Stand aside!",
+        "file": "vox-magna-assets/Odin/heavy_attack.mp3",
+        "duration": 3.8,
+        "sha256": "787cb754fcb627c502851d3454e455c392efcb7c1549e3d50bfc36bc93d15a61"
+      },
+      {
+        "event": "guard",
+        "text": "I foresaw that.",
+        "file": "vox-magna-assets/Odin/guard.mp3",
+        "duration": 4.35,
+        "sha256": "49a9a600d41af75d9103b3c466d548a9299a3101e4153ffec87396f7b2386ad6"
+      },
+      {
+        "event": "hurt",
+        "text": "Ngh!",
+        "file": "vox-magna-assets/Odin/hurt.mp3",
+        "duration": 1.7,
+        "sha256": "32da71f8003792d041f0ac44ae1ca79fcfd0224f408cb611fbec5f4aaa383164"
+      },
+      {
+        "event": "special",
+        "text": "Ravens, to me!",
+        "file": "vox-magna-assets/Odin/special.mp3",
+        "duration": 4.15,
+        "sha256": "8388d5362af52fa84fccf164f68d57c935d6f3a4114fc444b9e087be0ac36c88"
+      },
+      {
+        "event": "ultimate",
+        "text": "Ride, Sleipnir! Let the nine worlds tremble!",
+        "file": "vox-magna-assets/Odin/ultimate.mp3",
+        "duration": 4.25,
+        "sha256": "52a2218ed0a37fb6c64949a87e696a24eed3e9884236c1a03ddc3c87e0da8b95"
+      },
+      {
+        "event": "victory",
+        "text": "Another lesson learned.",
+        "file": "vox-magna-assets/Odin/victory.mp3",
+        "duration": 3.8,
+        "sha256": "33687b354517e5b5472d1e98adc8213fe14dac6884c6b4302d706c1c458da81b"
+      },
+      {
+        "event": "defeat",
+        "text": "Even the wise must learn.",
+        "file": "vox-magna-assets/Odin/defeat.mp3",
+        "duration": 4.1,
+        "sha256": "1758650489228642e50739525b2e758fa4ae9cafcedf6453fd8d719988d39d1f"
+      }
+    ],
+    "23": [
+      {
+        "event": "select",
+        "text": "The shadow beckons.",
+        "file": "vox-magna-assets/Ahriman/select.mp3",
+        "duration": 4.05,
+        "sha256": "4ee4b4747720262a5ef72b9b76bd616ed80fa171ca928860f3e83a03492de41f"
+      },
+      {
+        "event": "intro",
+        "text": "Doubt is a doorway. The shadow awaits.",
+        "file": "vox-magna-assets/Ahriman/intro.mp3",
+        "duration": 4.55,
+        "sha256": "64caafda7c5236d323992780e37fd7f1412a74303af2e52a2f278c3d854be706"
+      },
+      {
+        "event": "rival_1",
+        "text": "Odin, what secrets do your ravens keep from you?",
+        "file": "vox-magna-assets/Ahriman/rival_1.mp3",
+        "duration": 4.2,
+        "sha256": "c9e5f1470738edc6b6728e41518ca4c1c4c6fa7c3e29f7dae1d9c0cf2fe581f3",
+        "opponent": 18
+      },
+      {
+        "event": "rival_2",
+        "text": "Wukong, even laughter casts a shadow.",
+        "file": "vox-magna-assets/Ahriman/rival_2.mp3",
+        "duration": 4.65,
+        "sha256": "cc70f3baa2ca32ddfb7f1ba71f46426731c47f24d4c965b9821ed3147d918e90",
+        "opponent": 29
+      },
+      {
+        "event": "light_attack",
+        "text": "Observe.",
+        "file": "vox-magna-assets/Ahriman/light_attack.mp3",
+        "duration": 4.15,
+        "sha256": "9705c84fad79a9da7de87b417369b43d3c2fb7b23143442ad7a8cc30555f43a6"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "A little closer.",
+        "file": "vox-magna-assets/Ahriman/heavy_attack.mp3",
+        "duration": 4.25,
+        "sha256": "4566a8f11fd8c1019ad64de997238ebf886660a588bccaa970209591c0fa2df2"
+      },
+      {
+        "event": "guard",
+        "text": "Predictable.",
+        "file": "vox-magna-assets/Ahriman/guard.mp3",
+        "duration": 4.3,
+        "sha256": "ce66aaa9490c96c09e5902f9da778056d72556438db937f55e9c0d6d5f698a20"
+      },
+      {
+        "event": "hurt",
+        "text": "Ah!",
+        "file": "vox-magna-assets/Ahriman/hurt.mp3",
+        "duration": 2.65,
+        "sha256": "198a5b20468a558e92694dfd5094b7285f0b939c516c9d519ae72a1fc14dabdd"
+      },
+      {
+        "event": "special",
+        "text": "Shadow passage.",
+        "file": "vox-magna-assets/Ahriman/special.mp3",
+        "duration": 3.45,
+        "sha256": "bceacb1d99b1b14ea2b7844535f98325420213e4b22a8d71dceaf44cea712408"
+      },
+      {
+        "event": "ultimate",
+        "text": "Behold the night beyond the stars!",
+        "file": "vox-magna-assets/Ahriman/ultimate.mp3",
+        "duration": 4.3,
+        "sha256": "c26c9ccbe5447629cc023d08d51c68f7be74e609765eb75f9c1b00e55dacd29e"
+      },
+      {
+        "event": "victory",
+        "text": "The shadow remains.",
+        "file": "vox-magna-assets/Ahriman/victory.mp3",
+        "duration": 4.5,
+        "sha256": "ad241ca4edd7c2ed87abd42b973dce9a5761c7cfc01f51cebfa9b8696ea53750"
+      },
+      {
+        "event": "defeat",
+        "text": "Darkness is patient.",
+        "file": "vox-magna-assets/Ahriman/defeat.mp3",
+        "duration": 4.65,
+        "sha256": "13d01fe9f08b570b99c97e96e4dda0e04dd9bf32503200920f94d2837ace7489"
+      }
+    ],
+    "29": [
+      {
+        "event": "select",
+        "text": "The Great Sage is here!",
+        "file": "vox-magna-assets/Sun-Wukong/select.mp3",
+        "duration": 4.7,
+        "sha256": "69e161907f721b0cb8ac177bdcf7d6d6f4c2ffe076f94ea0cd70279d11077506"
+      },
+      {
+        "event": "intro",
+        "text": "Come on! Show me something clever!",
+        "file": "vox-magna-assets/Sun-Wukong/intro.mp3",
+        "duration": 4.55,
+        "sha256": "a13ab20f84698606085ee98e6ac741a93c53e6b646b7c7e8f318b047b80b434c"
+      },
+      {
+        "event": "rival_1",
+        "text": "Odin, can those ravens do somersaults?",
+        "file": "vox-magna-assets/Sun-Wukong/rival_1.mp3",
+        "duration": 4.65,
+        "sha256": "ed07f766223ce211515f2c57f2cc8651b3339c1fecd9c50d0cfe6700e408f614",
+        "opponent": 18
+      },
+      {
+        "event": "rival_2",
+        "text": "Epona, I bet my cloud is faster than your horse.",
+        "file": "vox-magna-assets/Sun-Wukong/rival_2.mp3",
+        "duration": 4.65,
+        "sha256": "6ad9b310ac2ac59f67ce25c7eb1ed01ce2faecb0415fec2edb11265cca6ec0b1",
+        "opponent": 3
+      },
+      {
+        "event": "light_attack",
+        "text": "Ha!",
+        "file": "vox-magna-assets/Sun-Wukong/light_attack.mp3",
+        "duration": 4.6,
+        "sha256": "08170928af63be11b903c52fcfe07509d6d90948ff175a7eb941430a940ca2a6"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Catch this!",
+        "file": "vox-magna-assets/Sun-Wukong/heavy_attack.mp3",
+        "duration": 4.4,
+        "sha256": "e74448c37cf114fe83332740b8eab20b8ae7b563d588d51768e808806fbc36f2"
+      },
+      {
+        "event": "guard",
+        "text": "Too easy!",
+        "file": "vox-magna-assets/Sun-Wukong/guard.mp3",
+        "duration": 4.85,
+        "sha256": "6b2a074132da95b105b50c70f8f67f816c07ea879c73a953c693a11fbb9c8998"
+      },
+      {
+        "event": "hurt",
+        "text": "Ow!",
+        "file": "vox-magna-assets/Sun-Wukong/hurt.mp3",
+        "duration": 3.85,
+        "sha256": "437997947af6b4b2ea155c66188869345b364a4b9f1eb0b7abc37f2ee4ad561d"
+      },
+      {
+        "event": "special",
+        "text": "Cloud staff!",
+        "file": "vox-magna-assets/Sun-Wukong/special.mp3",
+        "duration": 4.65,
+        "sha256": "05705cac93f0530633e053b5f956e814604fc8bee1a519060a951f68806f0ccd"
+      },
+      {
+        "event": "ultimate",
+        "text": "One monkey? Try a thousand!",
+        "file": "vox-magna-assets/Sun-Wukong/ultimate.mp3",
+        "duration": 4.45,
+        "sha256": "85cbba460cfc3d265e826f7f11da37c73780e90f16d2f87699beefd4c0c9efe1"
+      },
+      {
+        "event": "victory",
+        "text": "Too slow!",
+        "file": "vox-magna-assets/Sun-Wukong/victory.mp3",
+        "duration": 4.55,
+        "sha256": "5cab0037b02cc9babd2451740f23b3ea39c2f62780b7d4fbfc2d5be48ae1baa2"
+      },
+      {
+        "event": "defeat",
+        "text": "All right, best of three?",
+        "file": "vox-magna-assets/Sun-Wukong/defeat.mp3",
+        "duration": 4.6,
+        "sha256": "fb5863c144a2f6c1eac4d59e8e163bdbafcadc5a80cb77634e299214dd87e3b8"
+      }
+    ],
+    "15": [
+      {
+        "event": "select",
+        "text": "Wisdom guides my hand.",
+        "file": "vox-magna-assets/Athena/select.mp3",
+        "duration": 4.6,
+        "sha256": "e2f032a07f775100a761afa30bae03f424c5d86c26c1966cd788bb0eea89f496"
+      },
+      {
+        "event": "intro",
+        "text": "Wisdom before fury. You have already shown me your weakness.",
+        "file": "vox-magna-assets/Athena/intro.mp3",
+        "duration": 4.7,
+        "sha256": "bfc5451e3404743536fb2aaf790ec39da9009b72141ccabea9a79bde8591ad0f"
+      },
+      {
+        "event": "rival_1",
+        "text": "Leonidas, courage is only half a strategy.",
+        "file": "vox-magna-assets/Athena/rival_1.mp3",
+        "duration": 4.65,
+        "sha256": "48dce1260ab16409a2e2ee1ce09489583c6139be904d13ccf5d37369f73e5705"
+      },
+      {
+        "event": "rival_2",
+        "text": "Odin, shall we see whose wisdom endures?",
+        "file": "vox-magna-assets/Athena/rival_2.mp3",
+        "duration": 4.75,
+        "sha256": "48f4168c9eb8ac3e2ffa926c2e7b06e514e8fcf422b150b79bf3edbbeb60fe8a",
+        "opponent": 18
+      },
+      {
+        "event": "light_attack",
+        "text": "Now!",
+        "file": "vox-magna-assets/Athena/light_attack.mp3",
+        "duration": 4.5,
+        "sha256": "97ef1c3e616dcb866d613fbc6ec9c80f69a09fa0fc55e7100e0bf87997555945"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Aegis!",
+        "file": "vox-magna-assets/Athena/heavy_attack.mp3",
+        "duration": 4.55,
+        "sha256": "95ac8613a3936cfb3c932be4e21b7e26c0f93865c77ce9603292129970a95c19"
+      },
+      {
+        "event": "guard",
+        "text": "I expected that.",
+        "file": "vox-magna-assets/Athena/guard.mp3",
+        "duration": 4.6,
+        "sha256": "27943d25a0558bee26f0bf7aad6a485cb683f66de55704f93a07dd10d5272e81"
+      },
+      {
+        "event": "hurt",
+        "text": "Ah!",
+        "file": "vox-magna-assets/Athena/hurt.mp3",
+        "duration": 4.3,
+        "sha256": "9625c9d27bf00ed90af546e1835ee8be96904409c5ab1d6cab1bfdac52539655"
+      },
+      {
+        "event": "special",
+        "text": "Aegis reversal!",
+        "file": "vox-magna-assets/Athena/special.mp3",
+        "duration": 4.45,
+        "sha256": "120d5d38816ff5f89d156c7773d47079a6f7d1720fd0ef5c9c919be39919895c"
+      },
+      {
+        "event": "ultimate",
+        "text": "Let wisdom illuminate the battlefield!",
+        "file": "vox-magna-assets/Athena/ultimate.mp3",
+        "duration": 4.65,
+        "sha256": "25bc48b668e46fe619b6c683dbb90bc6f595e2a8a17df33e642dbb2a5c9e7ac9"
+      },
+      {
+        "event": "victory",
+        "text": "Thought defeats haste.",
+        "file": "vox-magna-assets/Athena/victory.mp3",
+        "duration": 4.25,
+        "sha256": "6f06dc4f56e9a1290562ed410107a98ca26a6fc38554fa3c1a94109b64372064"
+      },
+      {
+        "event": "defeat",
+        "text": "A lesson worth remembering.",
+        "file": "vox-magna-assets/Athena/defeat.mp3",
+        "duration": 4.45,
+        "sha256": "32bf75d5048deb277e3f03a5dc780ccb5bcb8787a5345163129dba2bc85bbc9c"
+      }
+    ],
+    "1": [
+      {
+        "event": "select",
+        "text": "The Hound stands ready.",
+        "file": "vox-magna-assets/Cu-Chulainn/select.mp3",
+        "duration": 4.6,
+        "sha256": "8c416c9d7da66f349a204f43d6e14fd6b94649db1f8b0d04bb9cf19871b35721"
+      },
+      {
+        "event": "intro",
+        "text": "Come then. Let us see what you are made of.",
+        "file": "vox-magna-assets/Cu-Chulainn/intro.mp3",
+        "duration": 4.6,
+        "sha256": "e6d2e75c5083f0dc6998df8daa5198ea81985f87e67364f8a7e1b08feee3896e"
+      },
+      {
+        "event": "rival_1",
+        "text": "Odin, I hope your ravens know a good story.",
+        "file": "vox-magna-assets/Cu-Chulainn/rival_1.mp3",
+        "duration": 4.65,
+        "sha256": "0e98a993bc9b1af812ec5ae789d74a5c971bf68d2b653ab3db92af5749f31662",
+        "opponent": 18
+      },
+      {
+        "event": "rival_2",
+        "text": "Athena, I will give you something to think about.",
+        "file": "vox-magna-assets/Cu-Chulainn/rival_2.mp3",
+        "duration": 4.75,
+        "sha256": "7f474b3bedf95c9c644e5d5bebd0d4868ebde403fa79634c17285fcded5cec4c",
+        "opponent": 15
+      },
+      {
+        "event": "light_attack",
+        "text": "Ha!",
+        "file": "vox-magna-assets/Cu-Chulainn/light_attack.mp3",
+        "duration": 4.5,
+        "sha256": "3450c38639908fe6b001468a6336cd8a42b32c26007dc31ffbc16b6e68a63431"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Gae Bolga!",
+        "file": "vox-magna-assets/Cu-Chulainn/heavy_attack.mp3",
+        "duration": 4.65,
+        "sha256": "f9a1f91fe94b2621723f408b0a352d6ce4d2b987f42b16f208e169c3346866f9"
+      },
+      {
+        "event": "guard",
+        "text": "Not today!",
+        "file": "vox-magna-assets/Cu-Chulainn/guard.mp3",
+        "duration": 4.35,
+        "sha256": "44b3bab45d97a22a36a8279667fa9b026d6fd833dca031f902061a6ace93cd62"
+      },
+      {
+        "event": "hurt",
+        "text": "Ah!",
+        "file": "vox-magna-assets/Cu-Chulainn/hurt.mp3",
+        "duration": 4.65,
+        "sha256": "f86f3f898fdb6842c8e2b6b1619fc12e3c59ee22b83a7bc31e033d627ba2c0e7"
+      },
+      {
+        "event": "special",
+        "text": "Hound's fury!",
+        "file": "vox-magna-assets/Cu-Chulainn/special.mp3",
+        "duration": 4.6,
+        "sha256": "2a89c84c2ec17ead57051bcc31e3867d47e2389c5ad76ad8fe4a8f2f81f35239"
+      },
+      {
+        "event": "ultimate",
+        "text": "Let the hound of Ulster run wild!",
+        "file": "vox-magna-assets/Cu-Chulainn/ultimate.mp3",
+        "duration": 4.55,
+        "sha256": "4d7f5df2035437492c53aac80c01ead28a2a5f14cc3bb037ad76001214feea24"
+      },
+      {
+        "event": "victory",
+        "text": "That was a fine contest.",
+        "file": "vox-magna-assets/Cu-Chulainn/victory.mp3",
+        "duration": 4.1,
+        "sha256": "2a666749a70c323d98098d4998bb79cbd53b5727c7272765fc9cefd50e518943"
+      },
+      {
+        "event": "defeat",
+        "text": "I will rise again.",
+        "file": "vox-magna-assets/Cu-Chulainn/defeat.mp3",
+        "duration": 4.6,
+        "sha256": "44452de3966bd336f74b892bbef1daefe0b22836f2ad0d88a479b897c57e9c98"
+      }
+    ],
+    "0": [
+      {
+        "event": "select",
+        "text": "No crown can buy my people's freedom.",
+        "file": "vox-magna-assets/Boudica/select.mp3",
+        "duration": 4.85,
+        "sha256": "4ed39a5a13dd53de31ecdecc99cbe0df7f1d3c8039e1a46ceb6d76ac187b02b1"
+      },
+      {
+        "event": "intro",
+        "text": "Stand beneath the Iceni banner!",
+        "file": "vox-magna-assets/Boudica/intro.mp3",
+        "duration": 4.65,
+        "sha256": "fde94dd0f6c49c0e1258278386857a1d07ccc23468106acf3cc187e7f2f772d7"
+      },
+      {
+        "event": "rival_1",
+        "text": "Leonidas, will your shield defend freedom?",
+        "file": "vox-magna-assets/Boudica/rival_1.mp3",
+        "duration": 4.7,
+        "sha256": "645646c27e1f89b1beb8de4c6a113af7a0cef01bee0fd21b97047a98557958ab",
+        "opponent": 12
+      },
+      {
+        "event": "rival_2",
+        "text": "Cú Chulainn, lend me your courage!",
+        "file": "vox-magna-assets/Boudica/rival_2.mp3",
+        "duration": 4.0,
+        "sha256": "b85646ffc7045f4dc014aefd7f4b07ab4e01df77324c88abeae7ee1d706381c4",
+        "opponent": 1
+      },
+      {
+        "event": "light_attack",
+        "text": "For Britain!",
+        "file": "vox-magna-assets/Boudica/light_attack.mp3",
+        "duration": 3.05,
+        "sha256": "953dcce1d9118e50d47d00227022aa547a2d4d3bf1abe86771b133cef178df81"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Break their line!",
+        "file": "vox-magna-assets/Boudica/heavy_attack.mp3",
+        "duration": 4.2,
+        "sha256": "5caf27c9cae62239297f039adae14608e593b403eb8b57baacbab02ee3fcc604"
+      },
+      {
+        "event": "guard",
+        "text": "Hold fast!",
+        "file": "vox-magna-assets/Boudica/guard.mp3",
+        "duration": 3.25,
+        "sha256": "f829a0a19a6ee6de85bfd2f7b1136e8d97616651f67d49b9de40f6a3247dfa0a"
+      },
+      {
+        "event": "hurt",
+        "text": "Ah!",
+        "file": "vox-magna-assets/Boudica/hurt.mp3",
+        "duration": 4.4,
+        "sha256": "381296998752eeb560a4b0b9682ca7deb9ba7bb76b6994fe830dc21cdf68c201"
+      },
+      {
+        "event": "special",
+        "text": "Chariot charge!",
+        "file": "vox-magna-assets/Boudica/special.mp3",
+        "duration": 4.0,
+        "sha256": "af9b799978b9b4cc170aed122e3b845a3af3c54f2ddc87ffd07684be2f38af4a"
+      },
+      {
+        "event": "ultimate",
+        "text": "ICENI THUNDER! Ride down the tyrant!",
+        "file": "vox-magna-assets/Boudica/ultimate.mp3",
+        "duration": 4.2,
+        "sha256": "565a2c1a36ee7cb1294b69bd2f460b26b2e2fb3b07cf9243f0103e4035e58666"
+      },
+      {
+        "event": "victory",
+        "text": "The banner flies free.",
+        "file": "vox-magna-assets/Boudica/victory.mp3",
+        "duration": 4.45,
+        "sha256": "c9f36efaf11fce824900aab865ca816688357c14b21c121031b1d31c53d8ea7e"
+      },
+      {
+        "event": "defeat",
+        "text": "My people will rise again.",
+        "file": "vox-magna-assets/Boudica/defeat.mp3",
+        "duration": 4.1,
+        "sha256": "b3f4962816d72db4f196528d28ba1ea6a452de75175c0e653ab6b338ac17a209"
+      }
+    ],
+    "2": [
+      {
+        "event": "select",
+        "text": "The grove remembers all.",
+        "file": "vox-magna-assets/Cernunnos/select.mp3",
+        "duration": 4.3,
+        "sha256": "19c2914bb7c18188f94572a1171fbcafd334a1bd0e45cdd27b6fc011f839da7b"
+      },
+      {
+        "event": "intro",
+        "text": "Even stone remembers the forest.",
+        "file": "vox-magna-assets/Cernunnos/intro.mp3",
+        "duration": 4.65,
+        "sha256": "36dbec092a16487b78e85d494cb02c0a868c935ce8abb103953c165d35d9e2ce"
+      },
+      {
+        "event": "rival_1",
+        "text": "Epona, the woodland welcomes your steeds.",
+        "file": "vox-magna-assets/Cernunnos/rival_1.mp3",
+        "duration": 4.3,
+        "sha256": "d33b7f0180d2ff663d80cc0f0b70bb2f0f4910fd5502c3caad8d2984cbc883f1",
+        "opponent": 3
+      },
+      {
+        "event": "rival_2",
+        "text": "Odin, what wisdom do the roots hide?",
+        "file": "vox-magna-assets/Cernunnos/rival_2.mp3",
+        "duration": 4.6,
+        "sha256": "3571c8b3c78ab2d1211cec5f009c1cf2e216c199dd69258f3b622c270cc7e6d5",
+        "opponent": 18
+      },
+      {
+        "event": "light_attack",
+        "text": "Thorns!",
+        "file": "vox-magna-assets/Cernunnos/light_attack.mp3",
+        "duration": 4.3,
+        "sha256": "640ddcf44d9ff61d7a9614b259279d65874022cd7db429eed95a6de716aa4aee"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Root and branch!",
+        "file": "vox-magna-assets/Cernunnos/heavy_attack.mp3",
+        "duration": 4.7,
+        "sha256": "332a5653f540e24d6812af4ae68dfff967edbe3ec4305a007851574455e4997f"
+      },
+      {
+        "event": "guard",
+        "text": "Oak endure.",
+        "file": "vox-magna-assets/Cernunnos/guard.mp3",
+        "duration": 4.45,
+        "sha256": "711aea4687888cd5a6a9c3a33f46470ddc9df1809b23871cfd4cf766df9a5856"
+      },
+      {
+        "event": "hurt",
+        "text": "Hngh!",
+        "file": "vox-magna-assets/Cernunnos/hurt.mp3",
+        "duration": 4.3,
+        "sha256": "6a53f7afbde58247d9893b102a0b0af5e46e0b97ad93090bcee6c66ff08152e3"
+      },
+      {
+        "event": "special",
+        "text": "Briar circle!",
+        "file": "vox-magna-assets/Cernunnos/special.mp3",
+        "duration": 4.5,
+        "sha256": "ae41959c1944eb5686818505b36e90ca79b118a2864f154a8075e50e342ec1b1"
+      },
+      {
+        "event": "ultimate",
+        "text": "FOREST OF ANTLERS! Rise, ancient roots!",
+        "file": "vox-magna-assets/Cernunnos/ultimate.mp3",
+        "duration": 4.75,
+        "sha256": "5e0ae1eba1de5172d7c3845b7a8e1d8803e5dfce2e0b7a0502eed90df7988595"
+      },
+      {
+        "event": "victory",
+        "text": "The green world endures.",
+        "file": "vox-magna-assets/Cernunnos/victory.mp3",
+        "duration": 4.45,
+        "sha256": "e6c7d9ae7948575bf5a1b6db4164b2db1732794d08d2d9bfc371c94bd95659bf"
+      },
+      {
+        "event": "defeat",
+        "text": "The forest will awaken.",
+        "file": "vox-magna-assets/Cernunnos/defeat.mp3",
+        "duration": 3.5,
+        "sha256": "85393613d397f27b908b5aad8a64c0e6ef5dd282da216b670d12045a0f7ff6bf"
+      }
+    ],
+    "4": [
+      {
+        "event": "select",
+        "text": "The four quarters shall unite.",
+        "file": "vox-magna-assets/Sargon/select.mp3",
+        "duration": 4.5,
+        "sha256": "e83dde13d5442da481dd1838e949c795104f10629b4bfd7cba5146f7922afe2d"
+      },
+      {
+        "event": "intro",
+        "text": "Stand beneath my standard.",
+        "file": "vox-magna-assets/Sargon/intro.mp3",
+        "duration": 4.25,
+        "sha256": "e0e055de8f79a555e87c071dff0ca2a194c281489281303de250f5c0d4f30ae5"
+      },
+      {
+        "event": "rival_1",
+        "text": "Gilgamesh, a king must command more than walls.",
+        "file": "vox-magna-assets/Sargon/rival_1.mp3",
+        "duration": 4.3,
+        "sha256": "5d5af482cc4e3e4810b1ad8e05e39ee2827dc41471caa55ece1a01f9d4596787",
+        "opponent": 5
+      },
+      {
+        "event": "rival_2",
+        "text": "Cyrus, let our standards meet.",
+        "file": "vox-magna-assets/Sargon/rival_2.mp3",
+        "duration": 3.9,
+        "sha256": "210a273f7d5063d25649380b015d02aae83fd6dbe253dc6f5979c4b5a07dae92",
+        "opponent": 20
+      },
+      {
+        "event": "light_attack",
+        "text": "Advance!",
+        "file": "vox-magna-assets/Sargon/light_attack.mp3",
+        "duration": 3.95,
+        "sha256": "9569cb18dcfdfaac39f423ff096de12bab6d4c1c8faf6c679addabd3e97d2528"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Break ranks!",
+        "file": "vox-magna-assets/Sargon/heavy_attack.mp3",
+        "duration": 4.25,
+        "sha256": "6670ea4c994711c46dd8b0a5d1ebf01e89ccabc390d7b4a03ae91b48e9e063af"
+      },
+      {
+        "event": "guard",
+        "text": "Shields up!",
+        "file": "vox-magna-assets/Sargon/guard.mp3",
+        "duration": 4.3,
+        "sha256": "fa8f146c5fd97938789bae1daac418b34729e154ff50ea5f183d78a04cb6a8ec"
+      },
+      {
+        "event": "hurt",
+        "text": "Gah!",
+        "file": "vox-magna-assets/Sargon/hurt.mp3",
+        "duration": 4.1,
+        "sha256": "e910bb17f5a742d4993249c5fa352bbc0fee49560ff1af1bea6c26b9e8dbb451"
+      },
+      {
+        "event": "special",
+        "text": "Akkadian phalanx!",
+        "file": "vox-magna-assets/Sargon/special.mp3",
+        "duration": 4.15,
+        "sha256": "6f87747ceca728ee9ee5c1cda10d1000dac794b05603c7046390f3261bdecb7a"
+      },
+      {
+        "event": "ultimate",
+        "text": "EMPIRE OF FOUR QUARTERS! Advance, my host!",
+        "file": "vox-magna-assets/Sargon/ultimate.mp3",
+        "duration": 4.35,
+        "sha256": "bd3777ed4784b01da2906ea5ef0e927d21ce25cd4e048a0479d35b8face5cbfd"
+      },
+      {
+        "event": "victory",
+        "text": "The empire stands.",
+        "file": "vox-magna-assets/Sargon/victory.mp3",
+        "duration": 2.1,
+        "sha256": "182eee36ff8286cd24bbc690c965744c5a9e488e9a09803c975ff2ef14b5ff77"
+      },
+      {
+        "event": "defeat",
+        "text": "My standard will return.",
+        "file": "vox-magna-assets/Sargon/defeat.mp3",
+        "duration": 4.7,
+        "sha256": "82076732ec5aaa08a7c81656ded56c495914185fc6a0c8e3c8bd9b9c6e2d8b7d"
+      }
+    ],
+    "7": [
+      {
+        "event": "select",
+        "text": "Look upon the evening star.",
+        "file": "vox-magna-assets/Ishtar/select.mp3",
+        "duration": 4.75,
+        "sha256": "3f827ffcf3df4d640f8b70835672f1b270f4cac73dae18f2c17b93b4c60e9a28"
+      },
+      {
+        "event": "intro",
+        "text": "Watch the heavens descend.",
+        "file": "vox-magna-assets/Ishtar/intro.mp3",
+        "duration": 4.65,
+        "sha256": "e6a5c87e55841f4cda9cd1f3558314309b4ccba7ac7b4ec6b287a86d9667c191"
+      },
+      {
+        "event": "rival_1",
+        "text": "Marduk, the sky is not yours alone.",
+        "file": "vox-magna-assets/Ishtar/rival_1.mp3",
+        "duration": 4.75,
+        "sha256": "29e139a512d176d3a4d30c9dda6c8f99512ec4f6a709a252a1b73500e0e94d30",
+        "opponent": 6
+      },
+      {
+        "event": "rival_2",
+        "text": "Apollo, can your sunlight outshine Venus?",
+        "file": "vox-magna-assets/Ishtar/rival_2.mp3",
+        "duration": 4.65,
+        "sha256": "553f707a314fa759fc2410802695ecdfd9237da6f04f510efdc89427ee5a46a4",
+        "opponent": 14
+      },
+      {
+        "event": "light_attack",
+        "text": "Radiance!",
+        "file": "vox-magna-assets/Ishtar/light_attack.mp3",
+        "duration": 4.7,
+        "sha256": "209e6ffd3839df0187d3fcb3b0533d11604cbda75d8a88e1c3533dc472853b62"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Fall before me!",
+        "file": "vox-magna-assets/Ishtar/heavy_attack.mp3",
+        "duration": 1.9,
+        "sha256": "cdfd3b1c921491760a9c49e50cdd8094aaeb85f1156421d24d0513d90a237b0d"
+      },
+      {
+        "event": "guard",
+        "text": "Not today.",
+        "file": "vox-magna-assets/Ishtar/guard.mp3",
+        "duration": 1.6,
+        "sha256": "557f6f07e85d8e29146101fc55311dda2e68aff2505deb781387a662677402ba"
+      },
+      {
+        "event": "hurt",
+        "text": "Ah!",
+        "file": "vox-magna-assets/Ishtar/hurt.mp3",
+        "duration": 3.95,
+        "sha256": "8f3a5101c3ead2dea8832fa0c7eb3974892a1cbdf25584d27bddbd82d4ff7d2d"
+      },
+      {
+        "event": "special",
+        "text": "Evening star!",
+        "file": "vox-magna-assets/Ishtar/special.mp3",
+        "duration": 3.3,
+        "sha256": "fcfc1ce303f942dd3d48fec2069618fc98b2f9c5484514c6c42de0dcb04858ae"
+      },
+      {
+        "event": "ultimate",
+        "text": "QUEEN OF HEAVEN! Let the stars descend!",
+        "file": "vox-magna-assets/Ishtar/ultimate.mp3",
+        "duration": 4.8,
+        "sha256": "b9b77a645a2e7be0116ef0b617ed755c6dc1109696ac82cfa8100ca05b6ad9da"
+      },
+      {
+        "event": "victory",
+        "text": "The evening star burns.",
+        "file": "vox-magna-assets/Ishtar/victory.mp3",
+        "duration": 4.65,
+        "sha256": "df532ba9a09307fa46bd5cb61351629edf386631cd8ae32a5ff635a53a19247b"
+      },
+      {
+        "event": "defeat",
+        "text": "Even stars must set.",
+        "file": "vox-magna-assets/Ishtar/defeat.mp3",
+        "duration": 4.45,
+        "sha256": "20295c3dc6d39e608b142fd5bdd4efb0149c054034ba1d4a79370423e736f710"
+      }
+    ],
+    "9": [
+      {
+        "event": "select",
+        "text": "There is wisdom in every glyph.",
+        "file": "vox-magna-assets/Setne-Khamwas/select.mp3",
+        "duration": 4.55,
+        "sha256": "b28c1b5fad2b002df8f85c73defce4e75e52cdc68a89ae2cbc62b8b736dcd260"
+      },
+      {
+        "event": "intro",
+        "text": "A riddle for the battlefield.",
+        "file": "vox-magna-assets/Setne-Khamwas/intro.mp3",
+        "duration": 4.6,
+        "sha256": "a0182432e7241f74613c67f234337ca6a243bbfe00cf38b75f029e3b9586d383"
+      },
+      {
+        "event": "rival_1",
+        "text": "Ra, illuminate the hidden words.",
+        "file": "vox-magna-assets/Setne-Khamwas/rival_1.mp3",
+        "duration": 4.4,
+        "sha256": "6a3c51aaf2ebeced116c26d3645f17a9be15c79cd79055e8b2df94490913091e",
+        "opponent": 10
+      },
+      {
+        "event": "rival_2",
+        "text": "Athena, shall we test our wisdom?",
+        "file": "vox-magna-assets/Setne-Khamwas/rival_2.mp3",
+        "duration": 4.8,
+        "sha256": "d5c3bef0d73ee1703926ad421fcf5a10376137f7a79e1555d52786627e567428",
+        "opponent": 15
+      },
+      {
+        "event": "light_attack",
+        "text": "Be sealed!",
+        "file": "vox-magna-assets/Setne-Khamwas/light_attack.mp3",
+        "duration": 4.3,
+        "sha256": "a6bf599f2af6afe14e06fb06b5c8ca507f53c0990f59903ce137fa309d3f47b4"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Read this!",
+        "file": "vox-magna-assets/Setne-Khamwas/heavy_attack.mp3",
+        "duration": 4.2,
+        "sha256": "71115f5962b8328eaaff95ad4724c667cc63df35d4331e458138a804a01729a6"
+      },
+      {
+        "event": "guard",
+        "text": "Ward me.",
+        "file": "vox-magna-assets/Setne-Khamwas/guard.mp3",
+        "duration": 4.65,
+        "sha256": "f2f66f396095a43eb70e59c8326b52152f94c6a7a82404b3be6a0abe7767f8c4"
+      },
+      {
+        "event": "hurt",
+        "text": "Ah!",
+        "file": "vox-magna-assets/Setne-Khamwas/hurt.mp3",
+        "duration": 4.65,
+        "sha256": "66d34614033616fa6ea893c6021ed92d0d2356e64fd86cac81b17551ad0a350f"
+      },
+      {
+        "event": "special",
+        "text": "Scroll ward!",
+        "file": "vox-magna-assets/Setne-Khamwas/special.mp3",
+        "duration": 4.8,
+        "sha256": "219aad8782dc6076dbfc3371c0969df0b7053b9b17c9766740023eef0db97d3d"
+      },
+      {
+        "event": "ultimate",
+        "text": "SEAL OF THOTH! Let the hidden words awaken!",
+        "file": "vox-magna-assets/Setne-Khamwas/ultimate.mp3",
+        "duration": 4.9,
+        "sha256": "1deb46166bdc2366e36da5a858e32ab2d4b4047b16aa12dbe62edddfbde0df45"
+      },
+      {
+        "event": "victory",
+        "text": "The final glyph is written.",
+        "file": "vox-magna-assets/Setne-Khamwas/victory.mp3",
+        "duration": 4.35,
+        "sha256": "f05f42ad601a21c7f99bbcef9aab377d9ae738e147d2fad63a75e55be7b1f477"
+      },
+      {
+        "event": "defeat",
+        "text": "The riddle remains unsolved.",
+        "file": "vox-magna-assets/Setne-Khamwas/defeat.mp3",
+        "duration": 4.55,
+        "sha256": "94a8695a78900bd3fd31c86a83e08b01c0f8b2e378e5e3cf58c3d8ba6c115dfd"
+      }
+    ],
+    "12": [
+      {
+        "event": "select",
+        "text": "Sparta stands ready.",
+        "file": "vox-magna-assets/Leonidas/select.mp3",
+        "duration": 4.35,
+        "sha256": "b1d85430dab73044ce0716a0cca677b8dc236283089d903ed3595fe8c11e2bff"
+      },
+      {
+        "event": "intro",
+        "text": "You shall not pass my shield.",
+        "file": "vox-magna-assets/Leonidas/intro.mp3",
+        "duration": 4.65,
+        "sha256": "7fb47ab16742d0daae551fa0f446e1edf64f37c43e880c2c8eea5c9d7ce15825"
+      },
+      {
+        "event": "rival_1",
+        "text": "Boudicca, no tyrant is immortal.",
+        "file": "vox-magna-assets/Leonidas/rival_1.mp3",
+        "duration": 4.6,
+        "sha256": "bc77303c62b6d7eb65567eb446fdfd60cc293f7d03cfd929b048bcdad1197ac4",
+        "opponent": 0
+      },
+      {
+        "event": "rival_2",
+        "text": "Heracles, show me the strength of a lion.",
+        "file": "vox-magna-assets/Leonidas/rival_2.mp3",
+        "duration": 4.65,
+        "sha256": "b2488e8ae779d27688bd72e98bb659e9af62abddb814a641cb6b9ea2623b1509",
+        "opponent": 13
+      },
+      {
+        "event": "light_attack",
+        "text": "Strike!",
+        "file": "vox-magna-assets/Leonidas/light_attack.mp3",
+        "duration": 4.55,
+        "sha256": "cf68926c4052496a83259ef5ceaeeb8a4f11c1fb79ef9971ec97a5693d315133"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Hold the line!",
+        "file": "vox-magna-assets/Leonidas/heavy_attack.mp3",
+        "duration": 4.6,
+        "sha256": "cc86d5c5fd5aa8ffff77e7419870087fb2a3993b9a234e01421b4c1284c8d1c6"
+      },
+      {
+        "event": "guard",
+        "text": "Shield high!",
+        "file": "vox-magna-assets/Leonidas/guard.mp3",
+        "duration": 4.15,
+        "sha256": "7686c37f589ba9735e475e1f27bb2f9fc481ce5a180fe95baa206e0580fd14c6"
+      },
+      {
+        "event": "hurt",
+        "text": "Gah!",
+        "file": "vox-magna-assets/Leonidas/hurt.mp3",
+        "duration": 3.8,
+        "sha256": "959b34faee9a3f04923bc5f24f662beb111d0d4aaf2078dbf20c513fbdbfd110"
+      },
+      {
+        "event": "special",
+        "text": "Bronze wall!",
+        "file": "vox-magna-assets/Leonidas/special.mp3",
+        "duration": 4.55,
+        "sha256": "dc06bf528ec063356528fa828602e7d07fe2bd9b5e157f7f609d4360eba1b37c"
+      },
+      {
+        "event": "ultimate",
+        "text": "LAST STAND! Shields together, Sparta!",
+        "file": "vox-magna-assets/Leonidas/ultimate.mp3",
+        "duration": 4.8,
+        "sha256": "ce0c2afaba3c54c166f17cc83294d668b16132ca70e2fbe96240c03f19bc8c0a"
+      },
+      {
+        "event": "victory",
+        "text": "The line is unbroken.",
+        "file": "vox-magna-assets/Leonidas/victory.mp3",
+        "duration": 4.5,
+        "sha256": "b4fc1396ca96984b79cd41164570e30921814c1fb0bc31ec5f76d795b5bc1025"
+      },
+      {
+        "event": "defeat",
+        "text": "Another will hold the line.",
+        "file": "vox-magna-assets/Leonidas/defeat.mp3",
+        "duration": 4.4,
+        "sha256": "0619f1cae55a7e19da62255f7e0e87b87687cead345ca8d6574ae21541ca9efb"
+      }
+    ],
+    "13": [
+      {
+        "event": "select",
+        "text": "Twelve labours were only the beginning.",
+        "file": "vox-magna-assets/Heracles/select.mp3",
+        "duration": 4.45,
+        "sha256": "f9d0c3e02cbd8d5b75fe079c7d81dd7e9ae5f4c75a50643fe6ad8773ddc888f5"
+      },
+      {
+        "event": "intro",
+        "text": "Is this my next trial?",
+        "file": "vox-magna-assets/Heracles/intro.mp3",
+        "duration": 4.75,
+        "sha256": "25bda9cbd82d9d99f1160e8cb5966d2d69a10eec0c1e99d7e371078e812e1975"
+      },
+      {
+        "event": "rival_1",
+        "text": "Leonidas, let's see that famous shield.",
+        "file": "vox-magna-assets/Heracles/rival_1.mp3",
+        "duration": 4.6,
+        "sha256": "93035d800ff3fb1d95eb8481d0e2e836235f956c6b1dcf7b9f488f4a0c0dfd26",
+        "opponent": 12
+      },
+      {
+        "event": "rival_2",
+        "text": "Apollo, no arrows will stop these fists.",
+        "file": "vox-magna-assets/Heracles/rival_2.mp3",
+        "duration": 4.75,
+        "sha256": "37981217277867869413879799c155a19de06e523cbc437bec3d7cff309c0664",
+        "opponent": 14
+      },
+      {
+        "event": "light_attack",
+        "text": "Ha!",
+        "file": "vox-magna-assets/Heracles/light_attack.mp3",
+        "duration": 4.45,
+        "sha256": "5370e15158aac4a98618b6c81882ccb67dfbe6c55b0c4d3d7332812f35a361a6"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Feel my strength!",
+        "file": "vox-magna-assets/Heracles/heavy_attack.mp3",
+        "duration": 4.15,
+        "sha256": "88fe62df091297f90fec4e46001c5bf898bb0827c7ce59fb1ac66f08be8d7455"
+      },
+      {
+        "event": "guard",
+        "text": "Not enough!",
+        "file": "vox-magna-assets/Heracles/guard.mp3",
+        "duration": 4.1,
+        "sha256": "02ed1f05aff8125db00dd7fad020b70b97dbc529833381456a6ea9ced54af558"
+      },
+      {
+        "event": "hurt",
+        "text": "Ugh!",
+        "file": "vox-magna-assets/Heracles/hurt.mp3",
+        "duration": 4.0,
+        "sha256": "1fa24ba72c12d233b2056ea645ee68fc4da0225a2c6bb78675df0d47188abbd1"
+      },
+      {
+        "event": "special",
+        "text": "Lion's embrace!",
+        "file": "vox-magna-assets/Heracles/special.mp3",
+        "duration": 4.65,
+        "sha256": "0f66639ac1f375dae6805b5c1afc854250ca9f77c67ad302aab309c856aa37be"
+      },
+      {
+        "event": "ultimate",
+        "text": "TWELVE LABOURS! Let the earth tremble!",
+        "file": "vox-magna-assets/Heracles/ultimate.mp3",
+        "duration": 4.9,
+        "sha256": "0d3b9e2b4a2737f5bbdff61674488dad6fd371e36169b20b4738ff0e477dbc87"
+      },
+      {
+        "event": "victory",
+        "text": "Another labour completed.",
+        "file": "vox-magna-assets/Heracles/victory.mp3",
+        "duration": 4.9,
+        "sha256": "549a4f1dac221f34e7e0ffd45482349002c90bdcb63ae39fcf3f7e069e46d8f1"
+      },
+      {
+        "event": "defeat",
+        "text": "Even heroes stumble.",
+        "file": "vox-magna-assets/Heracles/defeat.mp3",
+        "duration": 4.3,
+        "sha256": "638d48b20e4ae3d3300914e2e7364699c440770bd2038818b8881a3e3661334b"
+      }
+    ],
+    "14": [
+      {
+        "event": "select",
+        "text": "The sun has chosen its archer.",
+        "file": "vox-magna-assets/Apollo/select.mp3",
+        "duration": 4.8,
+        "sha256": "3fb02ef772baaf00540beb9a08bbf4bfc69abedde393974df7ab049d4e2472a1"
+      },
+      {
+        "event": "intro",
+        "text": "My arrow needs no second chance.",
+        "file": "vox-magna-assets/Apollo/intro.mp3",
+        "duration": 4.75,
+        "sha256": "f5677872a34e5a5b1181c82b24ee9df502263674b04f300fb522acbaa0d2398f"
+      },
+      {
+        "event": "rival_1",
+        "text": "Athena, shall precision defeat wisdom?",
+        "file": "vox-magna-assets/Apollo/rival_1.mp3",
+        "duration": 4.7,
+        "sha256": "71cec255da6d02222dccb7d75c2573411a62c02bdb53d6ea39a6950ac12dddd9",
+        "opponent": 15
+      },
+      {
+        "event": "rival_2",
+        "text": "Ra, let us measure our sunlight.",
+        "file": "vox-magna-assets/Apollo/rival_2.mp3",
+        "duration": 4.8,
+        "sha256": "b21924cebcb3ab474e96e24f9a9519027e2c8134a719f42df63e6d7e6e3ac654",
+        "opponent": 10
+      },
+      {
+        "event": "light_attack",
+        "text": "Fly!",
+        "file": "vox-magna-assets/Apollo/light_attack.mp3",
+        "duration": 1.1,
+        "sha256": "615162a5369481de7751e06b8e715a753cba2b593fa50ddcb93dc5c6c15813df"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Perfect shot!",
+        "file": "vox-magna-assets/Apollo/heavy_attack.mp3",
+        "duration": 1.65,
+        "sha256": "566907f68c3ef6ecafb04a9c531ebbccd58166fdc277207aa9ce3bf4bd1f796a"
+      },
+      {
+        "event": "guard",
+        "text": "Missed me.",
+        "file": "vox-magna-assets/Apollo/guard.mp3",
+        "duration": 1.3,
+        "sha256": "3fa93f2aa7f2f6826a5f1a71a1d8489ef37fe4c98adeb654a89ce4dd82538774"
+      },
+      {
+        "event": "hurt",
+        "text": "Ah!",
+        "file": "vox-magna-assets/Apollo/hurt.mp3",
+        "duration": 2.6,
+        "sha256": "b60eee645b33fe36a904486a846cf494d66aeb1428e9254762767303d59d5f11"
+      },
+      {
+        "event": "special",
+        "text": "Sun arrow!",
+        "file": "vox-magna-assets/Apollo/special.mp3",
+        "duration": 1.35,
+        "sha256": "3c03202994e7133045863704b02cd6a3b9ad1b0d7c0f64c162b1149947ad9493"
+      },
+      {
+        "event": "ultimate",
+        "text": "ARROWS OF HELIOS! Rain down, golden fire!",
+        "file": "vox-magna-assets/Apollo/ultimate.mp3",
+        "duration": 4.8,
+        "sha256": "23a964170b686d0b49741f7b846b4812405a1855e1840a627eee43427cba8199"
+      },
+      {
+        "event": "victory",
+        "text": "A perfect trajectory.",
+        "file": "vox-magna-assets/Apollo/victory.mp3",
+        "duration": 1.75,
+        "sha256": "1992fd97d98a53c3139cc2c39c85b49946bff9ab776f04510511001e6bcb8d5e"
+      },
+      {
+        "event": "defeat",
+        "text": "The sun will rise again.",
+        "file": "vox-magna-assets/Apollo/defeat.mp3",
+        "duration": 4.35,
+        "sha256": "55225460d47a3c59d67706cba86320d908e8705c1b58bf3f8bd7efc1c82be594"
+      }
+    ],
+    "16": [
+      {
+        "event": "select",
+        "text": "I have sailed beyond the known world.",
+        "file": "vox-magna-assets/Erik-the-Red/select.mp3",
+        "duration": 4.5,
+        "sha256": "cdd111bc224c0fc5d39eb6bbbe1ab5b5091e0e876f3796c4b62acac6b4cef9cf"
+      },
+      {
+        "event": "intro",
+        "text": "The sea has hardened my blade.",
+        "file": "vox-magna-assets/Erik-the-Red/intro.mp3",
+        "duration": 4.4,
+        "sha256": "d1192b90be0e5b9d27d7504c1d12c73254d5fb3af88f8b5803f49283286f571e"
+      },
+      {
+        "event": "rival_1",
+        "text": "Odin, keep your ravens off my ship.",
+        "file": "vox-magna-assets/Erik-the-Red/rival_1.mp3",
+        "duration": 4.4,
+        "sha256": "bac7f67fa9cb42a33f6fd75d28a4a95eff61d204e321c9d55f6ee40e63aaf1ab",
+        "opponent": 18
+      },
+      {
+        "event": "rival_2",
+        "text": "Sigurd, let's see your mighty sword.",
+        "file": "vox-magna-assets/Erik-the-Red/rival_2.mp3",
+        "duration": 4.35,
+        "sha256": "98639aea299684e2a09e556a965d38870c8c1c31d5248e90dde6280f831c716c",
+        "opponent": 17
+      },
+      {
+        "event": "light_attack",
+        "text": "Ha!",
+        "file": "vox-magna-assets/Erik-the-Red/light_attack.mp3",
+        "duration": 4.15,
+        "sha256": "3ddc263a1a32d095094b11a88f9dfcc43fac496295ae77e8bac6817807a309b3"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Red axe!",
+        "file": "vox-magna-assets/Erik-the-Red/heavy_attack.mp3",
+        "duration": 4.35,
+        "sha256": "b796ecfd60759a60b3f893bc12a58318468b4526868c1d770fb0f9c6d89ac3d7"
+      },
+      {
+        "event": "guard",
+        "text": "Hold there!",
+        "file": "vox-magna-assets/Erik-the-Red/guard.mp3",
+        "duration": 3.6,
+        "sha256": "e4320bf3868ffd6f5313220f99125bc3f81ff6562194ce736c31f939a29acfe9"
+      },
+      {
+        "event": "hurt",
+        "text": "Gah!",
+        "file": "vox-magna-assets/Erik-the-Red/hurt.mp3",
+        "duration": 3.6,
+        "sha256": "b5c83b0f3abf659f7d97cf26cbfde677ba11d06c7022d6bf51661b089d38bf3a"
+      },
+      {
+        "event": "special",
+        "text": "Through ice and fire!",
+        "file": "vox-magna-assets/Erik-the-Red/special.mp3",
+        "duration": 3.95,
+        "sha256": "e2bb8e23211d966db7b2cb047846f284a640c84432698b4a1282502be5780fb8"
+      },
+      {
+        "event": "ultimate",
+        "text": "RED TIDE! Let the storm take you!",
+        "file": "vox-magna-assets/Erik-the-Red/ultimate.mp3",
+        "duration": 4.5,
+        "sha256": "9dba74d3e86aedafd43d8173a480e543f8b1e05f48a480d2179f6a27e7ebc579"
+      },
+      {
+        "event": "victory",
+        "text": "Raise the sails again.",
+        "file": "vox-magna-assets/Erik-the-Red/victory.mp3",
+        "duration": 3.8,
+        "sha256": "41be8672807f2fc314dc8838e52e5eed5414f7d5cb68738ea56e8511564e69c5"
+      },
+      {
+        "event": "defeat",
+        "text": "I'll find another shore.",
+        "file": "vox-magna-assets/Erik-the-Red/defeat.mp3",
+        "duration": 3.55,
+        "sha256": "528f17a6c731d4b7f253e3d5cf49be7527a222b3b11a4f9f173c9925e62829c7"
+      }
+    ],
+    "17": [
+      {
+        "event": "select",
+        "text": "I am Sigurd, bearer of Gram.",
+        "file": "vox-magna-assets/Sigurd/select.mp3",
+        "duration": 4.6,
+        "sha256": "bf3fae6b78fdbe0b78847f1c76c1c4674d2de83ea4024508a8ae3f12c87381ab"
+      },
+      {
+        "event": "intro",
+        "text": "My blade knows no fear.",
+        "file": "vox-magna-assets/Sigurd/intro.mp3",
+        "duration": 4.85,
+        "sha256": "80fb745258518998e15cacd30c587c4423928cdbe1391c80e5c32b95b24cb0e7"
+      },
+      {
+        "event": "rival_1",
+        "text": "Odin, did you foresee this day?",
+        "file": "vox-magna-assets/Sigurd/rival_1.mp3",
+        "duration": 4.8,
+        "sha256": "8abca7d6263084cad4fcc30060356e00bb6826b9f6860742f12365e7c67c7462",
+        "opponent": 18
+      },
+      {
+        "event": "rival_2",
+        "text": "Erik, your axe against Gram!",
+        "file": "vox-magna-assets/Sigurd/rival_2.mp3",
+        "duration": 4.75,
+        "sha256": "28a6a4eb37752e8130751cd9c15ee1a36b926ad5613cd56693feb30b4932062c",
+        "opponent": 16
+      },
+      {
+        "event": "light_attack",
+        "text": "Strike!",
+        "file": "vox-magna-assets/Sigurd/light_attack.mp3",
+        "duration": 4.9,
+        "sha256": "5ac033608913f04762791dd112ba0843f6bb00e6bf11ea35800726c13161c9fc"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Dragon cleaver!",
+        "file": "vox-magna-assets/Sigurd/heavy_attack.mp3",
+        "duration": 4.7,
+        "sha256": "4471e4746a98bf98b8205efa82fa4ced12389acd12e7e5d88015f9dc25236bd5"
+      },
+      {
+        "event": "guard",
+        "text": "Stand firm!",
+        "file": "vox-magna-assets/Sigurd/guard.mp3",
+        "duration": 4.4,
+        "sha256": "fae4ac695652737f8e8bcef3c7b03cff112fc8dd39f403f2bfbb396c34f150fd"
+      },
+      {
+        "event": "hurt",
+        "text": "Ah!",
+        "file": "vox-magna-assets/Sigurd/hurt.mp3",
+        "duration": 3.75,
+        "sha256": "140c864f9f3dcf834447c83f70062d6f61e44c3a7a499fce28227e92ff44ac97"
+      },
+      {
+        "event": "special",
+        "text": "Gram, awaken!",
+        "file": "vox-magna-assets/Sigurd/special.mp3",
+        "duration": 4.75,
+        "sha256": "616996a1e2bbd6df1e3bc614a8157ab57fab53603a8aa25a8bd6cef536e59acf"
+      },
+      {
+        "event": "ultimate",
+        "text": "FAFNIR'S BANE! Cleave through the serpent!",
+        "file": "vox-magna-assets/Sigurd/ultimate.mp3",
+        "duration": 4.6,
+        "sha256": "0374765d6b67ddcb83d3945b6837e44b69ad7f0552c8862f4e13886731fb2b40"
+      },
+      {
+        "event": "victory",
+        "text": "The serpent's shadow is gone.",
+        "file": "vox-magna-assets/Sigurd/victory.mp3",
+        "duration": 3.95,
+        "sha256": "6644e3d8fe4c1c52de8ab01fb39a5b25c3047ca79278769f8cb6c306657823b7"
+      },
+      {
+        "event": "defeat",
+        "text": "My saga is not yet ended.",
+        "file": "vox-magna-assets/Sigurd/defeat.mp3",
+        "duration": 4.4,
+        "sha256": "6005d5270b2d313aa1a12354832f7f3550d18de4e5b9b38bcddfbc83f0e263be"
+      }
+    ],
+    "21": [
+      {
+        "event": "select",
+        "text": "I am Rostam, son of Zal.",
+        "file": "vox-magna-assets/Rostam/select.mp3",
+        "duration": 4.6,
+        "sha256": "bf43d9df9aa1acb0e8efa0b4648102d387fae615f8cc85a84011f01a21bfc3d6"
+      },
+      {
+        "event": "intro",
+        "text": "Show me your strength.",
+        "file": "vox-magna-assets/Rostam/intro.mp3",
+        "duration": 4.7,
+        "sha256": "a3d48d905d5d1d65583a3a301dddc70fe7b5b6e2ec87c123477fbc677647db7e"
+      },
+      {
+        "event": "rival_1",
+        "text": "Mithra, witness my honour.",
+        "file": "vox-magna-assets/Rostam/rival_1.mp3",
+        "duration": 4.45,
+        "sha256": "5a6e58b6fe858dabf262dc9a1b6a79f65664627d02604a16bb9a09452730b2bb",
+        "opponent": 22
+      },
+      {
+        "event": "rival_2",
+        "text": "Heracles, let our strength be tested.",
+        "file": "vox-magna-assets/Rostam/rival_2.mp3",
+        "duration": 4.6,
+        "sha256": "14a824b11d22cedc18cf1802ddf54aad0e236525b823e5e76c2881c3c0839962",
+        "opponent": 13
+      },
+      {
+        "event": "light_attack",
+        "text": "Ha!",
+        "file": "vox-magna-assets/Rostam/light_attack.mp3",
+        "duration": 4.2,
+        "sha256": "ca3aecb8ee675b39bdf2562c79db4b20013aef3f56987fc18e3db098b168a748"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Feel my hammer!",
+        "file": "vox-magna-assets/Rostam/heavy_attack.mp3",
+        "duration": 3.75,
+        "sha256": "eb484b13e1211333c5f67667ac32d552920b3f093405b1d88302c6910ecc36ec"
+      },
+      {
+        "event": "guard",
+        "text": "Rakhsh, steady!",
+        "file": "vox-magna-assets/Rostam/guard.mp3",
+        "duration": 3.9,
+        "sha256": "69ecf09984fac28ed8a79f228262920c019e3a0017a1b519c4d1085666360ec6"
+      },
+      {
+        "event": "hurt",
+        "text": "Gah!",
+        "file": "vox-magna-assets/Rostam/hurt.mp3",
+        "duration": 3.95,
+        "sha256": "0698b2645136514f1035799bf2d555d3e2bdcfa1ae8ed0538aca06cca9b54105"
+      },
+      {
+        "event": "special",
+        "text": "Champion's hammer!",
+        "file": "vox-magna-assets/Rostam/special.mp3",
+        "duration": 3.25,
+        "sha256": "6e7e4471ec90602be072d0039bf71d92c8071eaa87e90bab105811aec967a7bb"
+      },
+      {
+        "event": "ultimate",
+        "text": "SEVEN TRIALS! Earth, bear my strength!",
+        "file": "vox-magna-assets/Rostam/ultimate.mp3",
+        "duration": 4.2,
+        "sha256": "6e7c2b89cd58d980f1e04f86bfd19d5e415dc8b58675af9d728ce4407bdadf4d"
+      },
+      {
+        "event": "victory",
+        "text": "My arm does not tire.",
+        "file": "vox-magna-assets/Rostam/victory.mp3",
+        "duration": 4.45,
+        "sha256": "30c3fad9579e7fd35556d799582cae0b4d79c98aa0864c53bc80710ac6fc2bc8"
+      },
+      {
+        "event": "defeat",
+        "text": "Honour outlives defeat.",
+        "file": "vox-magna-assets/Rostam/defeat.mp3",
+        "duration": 4.4,
+        "sha256": "e0a4c9ec7f64f34261d3c2a8514268eaf07cb3296d9038b01d5db60a5c353f01"
+      }
+    ],
+    "22": [
+      {
+        "event": "select",
+        "text": "No oath escapes my sight.",
+        "file": "vox-magna-assets/Mithra/select.mp3",
+        "duration": 4.3,
+        "sha256": "81ede0409347bad91976e4a7ebf85791b7c2db0802f23e204abe694437e9dff8"
+      },
+      {
+        "event": "intro",
+        "text": "Let no promise be broken.",
+        "file": "vox-magna-assets/Mithra/intro.mp3",
+        "duration": 4.5,
+        "sha256": "7ab8ba32e682e33c4e1b3130fdef3309bd175b938beaf8a9b0351c168dd82171"
+      },
+      {
+        "event": "rival_1",
+        "text": "Ahriman, your deceit ends here.",
+        "file": "vox-magna-assets/Mithra/rival_1.mp3",
+        "duration": 4.5,
+        "sha256": "a7c7ba8bbb77c415f784f8165272d1ef8443973e82671b1076c79b97e7360b7a",
+        "opponent": 23
+      },
+      {
+        "event": "rival_2",
+        "text": "Rostam, may your honour remain.",
+        "file": "vox-magna-assets/Mithra/rival_2.mp3",
+        "duration": 4.3,
+        "sha256": "039e3093f10cfc7c8ae600e9eccdc4c1375e8e88b0d6392f4562d0636bf85f36",
+        "opponent": 21
+      },
+      {
+        "event": "light_attack",
+        "text": "Light!",
+        "file": "vox-magna-assets/Mithra/light_attack.mp3",
+        "duration": 4.15,
+        "sha256": "0eb878cc138a23603c019bffdee7b944caeeb17813401d16afcd0a19983cd357"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Be revealed!",
+        "file": "vox-magna-assets/Mithra/heavy_attack.mp3",
+        "duration": 4.35,
+        "sha256": "19e61eb614b47bdc99c85a04f82c42ae0182f2fa1f6749e22b1e6606e4d983f5"
+      },
+      {
+        "event": "guard",
+        "text": "By the oath!",
+        "file": "vox-magna-assets/Mithra/guard.mp3",
+        "duration": 4.55,
+        "sha256": "cf9bddbdf9893fe59440a560be21a4da2e45252dedbe337ccafe443daf5e5015"
+      },
+      {
+        "event": "hurt",
+        "text": "Ah!",
+        "file": "vox-magna-assets/Mithra/hurt.mp3",
+        "duration": 4.3,
+        "sha256": "bbaaeca0caac108608e34b42c6849bacaad2a328595cee7caacc176753b695d4"
+      },
+      {
+        "event": "special",
+        "text": "Radiant oath!",
+        "file": "vox-magna-assets/Mithra/special.mp3",
+        "duration": 4.1,
+        "sha256": "e840aa527066edd7bccfebbbd2eb50d614069c7ed26257d651fcef01fba81986"
+      },
+      {
+        "event": "ultimate",
+        "text": "OATH OF RADIANCE! Let truth burn bright!",
+        "file": "vox-magna-assets/Mithra/ultimate.mp3",
+        "duration": 4.65,
+        "sha256": "149727a3783afa6db2b8c3670232bb0078c140bbf0d585315078f3553ff8afd2"
+      },
+      {
+        "event": "victory",
+        "text": "The covenant endures.",
+        "file": "vox-magna-assets/Mithra/victory.mp3",
+        "duration": 3.9,
+        "sha256": "f39266850a9a31e204b5df6446d8c58108e211be7e55450f4b39651c48724c66"
+      },
+      {
+        "event": "defeat",
+        "text": "The covenant remains.",
+        "file": "vox-magna-assets/Mithra/defeat.mp3",
+        "duration": 4.5,
+        "sha256": "69b2c994a3d308fab8461fda4cf5f91e26535d13c92ea32245d421156c47e7df"
+      }
+    ],
+    "24": [
+      {
+        "event": "select",
+        "text": "Discipline first. Victory follows.",
+        "file": "vox-magna-assets/Chandragupta/select.mp3",
+        "duration": 4.55,
+        "sha256": "4223232225c914e7efc847c2adb979ead3fab7acbed53fb491e0dfe5143a0fd0"
+      },
+      {
+        "event": "intro",
+        "text": "Stand as one.",
+        "file": "vox-magna-assets/Chandragupta/intro.mp3",
+        "duration": 4.65,
+        "sha256": "58a54e700a94cae4c451749029d4fc1c3ff661ca4452141f5f9c276816de5f32"
+      },
+      {
+        "event": "rival_1",
+        "text": "Arjuna, guide my soldiers with your aim.",
+        "file": "vox-magna-assets/Chandragupta/rival_1.mp3",
+        "duration": 4.5,
+        "sha256": "338b4e23ae8af970aa7b60c7c48cc39c9a4af3e631d787e9b76f8762d60c7e57",
+        "opponent": 25
+      },
+      {
+        "event": "rival_2",
+        "text": "Sargon, witness the Mauryan ranks.",
+        "file": "vox-magna-assets/Chandragupta/rival_2.mp3",
+        "duration": 3.95,
+        "sha256": "b8263486d14bdda287955df984d98c2236a43240ff44f4c0e0675e7926a59785",
+        "opponent": 4
+      },
+      {
+        "event": "light_attack",
+        "text": "Advance!",
+        "file": "vox-magna-assets/Chandragupta/light_attack.mp3",
+        "duration": 4.05,
+        "sha256": "edaf9b7d7539f635747ee7c10348fc9026dd1b74e119c2d94a9e3c09e45c67ea"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Press forward!",
+        "file": "vox-magna-assets/Chandragupta/heavy_attack.mp3",
+        "duration": 4.25,
+        "sha256": "3ac2d4df4aa580125f4d73d51542f526b31583c232fa766f9004739d3990fe8e"
+      },
+      {
+        "event": "guard",
+        "text": "Formation!",
+        "file": "vox-magna-assets/Chandragupta/guard.mp3",
+        "duration": 4.45,
+        "sha256": "f75539b0b154f1ccd549508c755c4219cfb2f9eb60cd9cdfbcb2acb5b3d81668"
+      },
+      {
+        "event": "hurt",
+        "text": "Gah!",
+        "file": "vox-magna-assets/Chandragupta/hurt.mp3",
+        "duration": 4.1,
+        "sha256": "4413fa0432faf1e38a667f8a1b98f0562f81152e45b972d6f5d27eba1387c150"
+      },
+      {
+        "event": "special",
+        "text": "Elephant guard!",
+        "file": "vox-magna-assets/Chandragupta/special.mp3",
+        "duration": 5.55,
+        "sha256": "edac31b7520aaaf434b0d114c4e1c57baed26785f65d055aa418c1333f491e22"
+      },
+      {
+        "event": "ultimate",
+        "text": "MAURYAN VANGUARD! Forward, mighty elephants!",
+        "file": "vox-magna-assets/Chandragupta/ultimate.mp3",
+        "duration": 4.7,
+        "sha256": "5607c1b51b9e3cf88ec03ecbe83bc8ff6c6ef528c7a07de152b23fd7b5a839a2"
+      },
+      {
+        "event": "victory",
+        "text": "The ranks hold.",
+        "file": "vox-magna-assets/Chandragupta/victory.mp3",
+        "duration": 3.55,
+        "sha256": "9d5835934ee13b7f5d7d490679d24eec1c08289217c82f123f5e6d0c3c2e457b"
+      },
+      {
+        "event": "defeat",
+        "text": "We shall regroup.",
+        "file": "vox-magna-assets/Chandragupta/defeat.mp3",
+        "duration": 4.25,
+        "sha256": "70eaea05d34297579c21a07544e352fb27de94b21ac740159038212563af753d"
+      }
+    ],
+    "25": [
+      {
+        "event": "select",
+        "text": "My aim will not waver.",
+        "file": "vox-magna-assets/Arjuna/select.mp3",
+        "duration": 4.6,
+        "sha256": "3fd9e5c3285c53aa3c11ec2bdf2edc2b234fbdaf47ba285b537c346862d14996"
+      },
+      {
+        "event": "intro",
+        "text": "The target is already chosen.",
+        "file": "vox-magna-assets/Arjuna/intro.mp3",
+        "duration": 4.75,
+        "sha256": "02fad5d5e5347f8311a0e57510099ba16f2285a528bccaceb57861c25e0a14db"
+      },
+      {
+        "event": "rival_1",
+        "text": "Chandragupta, let the arrow lead your army.",
+        "file": "vox-magna-assets/Arjuna/rival_1.mp3",
+        "duration": 4.75,
+        "sha256": "e5b9f6cd93ade5cdd4f6de814d93dcba17d36bf82109bba98d11f3a7e832cb57",
+        "opponent": 24
+      },
+      {
+        "event": "rival_2",
+        "text": "Apollo, which bow will sing truer?",
+        "file": "vox-magna-assets/Arjuna/rival_2.mp3",
+        "duration": 4.75,
+        "sha256": "aecc57764362d160fb484167c97bf48748e5af62cedf8454114e23fcd116a22e",
+        "opponent": 14
+      },
+      {
+        "event": "light_attack",
+        "text": "Fly!",
+        "file": "vox-magna-assets/Arjuna/light_attack.mp3",
+        "duration": 1.35,
+        "sha256": "365d353b776634961f420e2b75f36394cffa95a7fe08c9bc0a558e7b0b080ae8"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Strike true!",
+        "file": "vox-magna-assets/Arjuna/heavy_attack.mp3",
+        "duration": 1.35,
+        "sha256": "b2248aaa8a799f7cd803ca1c35c624a72079049a1300fb848e10a7489ccbba99"
+      },
+      {
+        "event": "guard",
+        "text": "Steady.",
+        "file": "vox-magna-assets/Arjuna/guard.mp3",
+        "duration": 1.0,
+        "sha256": "d84248a7d1ad5d0c51c23f8a790e468624d73b3051665a3bc861864a49e8ea83"
+      },
+      {
+        "event": "hurt",
+        "text": "Ah!",
+        "file": "vox-magna-assets/Arjuna/hurt.mp3",
+        "duration": 1.6,
+        "sha256": "7bc7ce8638345c390f2ae533e1ae379b57fe0f8728a8cebb5398479a5cc8de4b"
+      },
+      {
+        "event": "special",
+        "text": "Gandiva volley!",
+        "file": "vox-magna-assets/Arjuna/special.mp3",
+        "duration": 4.15,
+        "sha256": "dfa5582fb5a5b2290f280c550204384603c1418f5716f1d41a5778298e41bf61"
+      },
+      {
+        "event": "ultimate",
+        "text": "GANDIVA'S OATH! Let a thousand arrows fly!",
+        "file": "vox-magna-assets/Arjuna/ultimate.mp3",
+        "duration": 4.45,
+        "sha256": "fe35779549d0e0a2f7448faae38aa70e17fc517a32b18ae8bd2b185386716160"
+      },
+      {
+        "event": "victory",
+        "text": "The arrow has spoken.",
+        "file": "vox-magna-assets/Arjuna/victory.mp3",
+        "duration": 2.4,
+        "sha256": "3c1029f297ee1b64b48f4e8e076a03f5b2c7339e516c42176fcb9bef9974ee73"
+      },
+      {
+        "event": "defeat",
+        "text": "I will return with purpose.",
+        "file": "vox-magna-assets/Arjuna/defeat.mp3",
+        "duration": 4.55,
+        "sha256": "3d013b2ff2b3e3ed24fcbf67ced4e5d3e5104a5602fc52cd4e1313d29392fb9f"
+      }
+    ],
+    "28": [
+      {
+        "event": "select",
+        "text": "The kingdoms shall stand as one.",
+        "file": "vox-magna-assets/Qin-Shi-Huang/select.mp3",
+        "duration": 4.55,
+        "sha256": "10341c4a409cbf9666874f73dedccbc37ef3ea5c62d8d5db0dd2799ed35de9df"
+      },
+      {
+        "event": "intro",
+        "text": "Observe my unbroken ranks.",
+        "file": "vox-magna-assets/Qin-Shi-Huang/intro.mp3",
+        "duration": 4.75,
+        "sha256": "0ff484b8768e68ee4272f26c98a39dc8a590f0567490dd66ada89d3d0de0420f"
+      },
+      {
+        "event": "rival_1",
+        "text": "Wukong, even mischief must answer law.",
+        "file": "vox-magna-assets/Qin-Shi-Huang/rival_1.mp3",
+        "duration": 4.7,
+        "sha256": "62e2d8a540f23ec0c6c8529623fa0e686afed9d0ff3a313688e04599ab3a3d5c",
+        "opponent": 29
+      },
+      {
+        "event": "rival_2",
+        "text": "Nezha, obey the imperial command.",
+        "file": "vox-magna-assets/Qin-Shi-Huang/rival_2.mp3",
+        "duration": 4.45,
+        "sha256": "32706a4d8693eb1068ba1996c532fe9f1b1f1c65c8266150370242e36949b1a2",
+        "opponent": 31
+      },
+      {
+        "event": "light_attack",
+        "text": "Advance!",
+        "file": "vox-magna-assets/Qin-Shi-Huang/light_attack.mp3",
+        "duration": 4.6,
+        "sha256": "212193bae37c491492fc240c4d8a7a22824ec00fa1554cc3dea1c34d1a6d3fd8"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Crush resistance!",
+        "file": "vox-magna-assets/Qin-Shi-Huang/heavy_attack.mp3",
+        "duration": 4.25,
+        "sha256": "d759da5c717762e95adbed53df86251d4184be8d6852702a71398b75523b9464"
+      },
+      {
+        "event": "guard",
+        "text": "Hold formation!",
+        "file": "vox-magna-assets/Qin-Shi-Huang/guard.mp3",
+        "duration": 4.35,
+        "sha256": "78b146851aca0bb25a6ac45bac0f95c040b5714918e3f3c07d6bd9ce9fc106cf"
+      },
+      {
+        "event": "hurt",
+        "text": "Gah!",
+        "file": "vox-magna-assets/Qin-Shi-Huang/hurt.mp3",
+        "duration": 3.45,
+        "sha256": "c0dabe0609ae09f6aff2b71aafc423183e4e25582c000d55202ca0895875425c"
+      },
+      {
+        "event": "special",
+        "text": "Terracotta line!",
+        "file": "vox-magna-assets/Qin-Shi-Huang/special.mp3",
+        "duration": 3.35,
+        "sha256": "68f361549725f5992f8b797ebfba4bced814a20888c9482180e4a3e7a695d4d7"
+      },
+      {
+        "event": "ultimate",
+        "text": "TERRACOTTA LEGION! March, immortal army!",
+        "file": "vox-magna-assets/Qin-Shi-Huang/ultimate.mp3",
+        "duration": 4.9,
+        "sha256": "5996ec18fb2caeb4cf496ccc2e2bb8fd989db8f49ef382b96fdef4dd3a075bd0"
+      },
+      {
+        "event": "victory",
+        "text": "The formation endures.",
+        "file": "vox-magna-assets/Qin-Shi-Huang/victory.mp3",
+        "duration": 4.0,
+        "sha256": "6244e7df6cd52d763c3c880bf2ef7e7510683c4287a6c770c0e567813f6d39cd"
+      },
+      {
+        "event": "defeat",
+        "text": "The empire shall endure.",
+        "file": "vox-magna-assets/Qin-Shi-Huang/defeat.mp3",
+        "duration": 4.25,
+        "sha256": "616fdecada1a0f01130e7af86bcb6ea62a8d75cfd2baba43daeadab26168402c"
+      }
+    ],
+    "30": [
+      {
+        "event": "select",
+        "text": "The day begins anew.",
+        "file": "vox-magna-assets/Xihe/select.mp3",
+        "duration": 4.55,
+        "sha256": "bca69d628155dace9ab22348045cb59cfc579850a09ee241991cea5d656f12cb"
+      },
+      {
+        "event": "intro",
+        "text": "The darkness is temporary.",
+        "file": "vox-magna-assets/Xihe/intro.mp3",
+        "duration": 4.6,
+        "sha256": "bab2654387116e46b6a609343fb352f59b24f9ef9f72a890fa28fb36ca150beb"
+      },
+      {
+        "event": "rival_1",
+        "text": "Wukong, be gentle with my heavens.",
+        "file": "vox-magna-assets/Xihe/rival_1.mp3",
+        "duration": 4.45,
+        "sha256": "e450b14f1ac8de0a8b6b6c4f46910f90be0a717c300f3efe1cf2e962e9f03b04",
+        "opponent": 29
+      },
+      {
+        "event": "rival_2",
+        "text": "Ra, behold the brilliance of ten suns.",
+        "file": "vox-magna-assets/Xihe/rival_2.mp3",
+        "duration": 4.8,
+        "sha256": "32bba37b75af468ee8442340c8fc738e2474dbdf9fd31bf33943d02a408a510e",
+        "opponent": 10
+      },
+      {
+        "event": "light_attack",
+        "text": "Shine!",
+        "file": "vox-magna-assets/Xihe/light_attack.mp3",
+        "duration": 4.45,
+        "sha256": "971eb83ae4292e0c8028cdaaf393409e2f3d957f499e5805bdf9767ce9607d30"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Golden light!",
+        "file": "vox-magna-assets/Xihe/heavy_attack.mp3",
+        "duration": 3.55,
+        "sha256": "ffa2aac7a4f70aed6543d8cf4b358ea3b184c135bc98ecdcfe09702fa3576b32"
+      },
+      {
+        "event": "guard",
+        "text": "Light protect me.",
+        "file": "vox-magna-assets/Xihe/guard.mp3",
+        "duration": 3.4,
+        "sha256": "68735aed0ded769df1ee44c751f1542685c4101f0942fffe2b93d7a62f5f3217"
+      },
+      {
+        "event": "hurt",
+        "text": "Ah!",
+        "file": "vox-magna-assets/Xihe/hurt.mp3",
+        "duration": 3.45,
+        "sha256": "e724a0f48fcc1457646eaef76586c6bfd746761553107a4c530b19d31cdcaea2"
+      },
+      {
+        "event": "special",
+        "text": "Golden dawn!",
+        "file": "vox-magna-assets/Xihe/special.mp3",
+        "duration": 4.05,
+        "sha256": "2d2f4dad2d68ec175912403dc289a1b6a3557fae43bad236bab816f8105d8ad1"
+      },
+      {
+        "event": "ultimate",
+        "text": "TEN SUNS! Rise, children of the dawn!",
+        "file": "vox-magna-assets/Xihe/ultimate.mp3",
+        "duration": 4.5,
+        "sha256": "60b270168a67234c5d3053f282f4460e24bf9bf0c4365f015ab33aeca44347fc"
+      },
+      {
+        "event": "victory",
+        "text": "The golden light returns.",
+        "file": "vox-magna-assets/Xihe/victory.mp3",
+        "duration": 4.6,
+        "sha256": "a8abbfab9a970fddc4c3f8685b7f8484f4422315a937b6f833ef387843696ef0"
+      },
+      {
+        "event": "defeat",
+        "text": "Tomorrow brings new light.",
+        "file": "vox-magna-assets/Xihe/defeat.mp3",
+        "duration": 5.35,
+        "sha256": "4badc30c4c4ffd13e5715b884db0f89386136ef0cb99b21ee4d751b4662b90ca"
+      }
+    ],
+    "31": [
+      {
+        "event": "select",
+        "text": "Try to keep up!",
+        "file": "vox-magna-assets/Nezha/select.mp3",
+        "duration": 4.8,
+        "sha256": "5a40157f729e9a2040ebfe7032c2e48c8a666e738c89d6e0a80d088cb09340d8"
+      },
+      {
+        "event": "intro",
+        "text": "You will have to be faster!",
+        "file": "vox-magna-assets/Nezha/intro.mp3",
+        "duration": 4.65,
+        "sha256": "78d2ff821ac1bb584c550cfdb735731ca368cd0e71c9882852fd0dc8b6cad481"
+      },
+      {
+        "event": "rival_1",
+        "text": "Wukong, let's see who reaches heaven first!",
+        "file": "vox-magna-assets/Nezha/rival_1.mp3",
+        "duration": 4.35,
+        "sha256": "d1f500739259d0fad92614dab39157a1bbb1997f2fd3f5ac3c46641013e908f5",
+        "opponent": 29
+      },
+      {
+        "event": "rival_2",
+        "text": "Qin, your soldiers can't catch me!",
+        "file": "vox-magna-assets/Nezha/rival_2.mp3",
+        "duration": 4.55,
+        "sha256": "b594e781dd810ef9d554d9981afe692e77d628a578495c2c89798ba54feef485",
+        "opponent": 28
+      },
+      {
+        "event": "light_attack",
+        "text": "Ha!",
+        "file": "vox-magna-assets/Nezha/light_attack.mp3",
+        "duration": 4.55,
+        "sha256": "f6d9c110f2be45ea029c4f8ad782ae3924566226cf0d7364ac84bdd3325e0ad9"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Burn bright!",
+        "file": "vox-magna-assets/Nezha/heavy_attack.mp3",
+        "duration": 4.0,
+        "sha256": "92bc714d09a5e58dc86e0e5c39aed665db570a73c35eddf01640cce1169b0485"
+      },
+      {
+        "event": "guard",
+        "text": "Too slow!",
+        "file": "vox-magna-assets/Nezha/guard.mp3",
+        "duration": 3.8,
+        "sha256": "d133727945628c14a9a9ca6ccf90d6e1e819e1dd6c77c3a231ae91331898b546"
+      },
+      {
+        "event": "hurt",
+        "text": "Ah!",
+        "file": "vox-magna-assets/Nezha/hurt.mp3",
+        "duration": 3.85,
+        "sha256": "b8aff6aba771df2e5f350a189e07ca9f2eb913b65abf39291c2d720b9e02e3dd"
+      },
+      {
+        "event": "special",
+        "text": "Wind-fire wheels!",
+        "file": "vox-magna-assets/Nezha/special.mp3",
+        "duration": 4.35,
+        "sha256": "57691753bd1f73f854cd1c2efda33717de46351ac247cc404f5a2bbb5597b633"
+      },
+      {
+        "event": "ultimate",
+        "text": "CELESTIAL WHEELS! Spin, fire and wind!",
+        "file": "vox-magna-assets/Nezha/ultimate.mp3",
+        "duration": 4.85,
+        "sha256": "c3d29c3016685bda50ac8d7947759081135ace1f71ca63def086fbbe526a71d4"
+      },
+      {
+        "event": "victory",
+        "text": "Not even close!",
+        "file": "vox-magna-assets/Nezha/victory.mp3",
+        "duration": 1.9,
+        "sha256": "b76119d8852486fd09501a4cb4b7d01457c8e8c6ec43a89879f6fbb5d6aed73e"
+      },
+      {
+        "event": "defeat",
+        "text": "Okay, that was impressive.",
+        "file": "vox-magna-assets/Nezha/defeat.mp3",
+        "duration": 2.25,
+        "sha256": "3f3f6d0f3363d678ba55cabe4ada2724ff4afe94eff30307815d555a824a22a5"
+      }
+    ],
+    "32": [
+      {
+        "event": "select",
+        "text": "My resolve is unbroken.",
+        "file": "vox-magna-assets/Cuauhtemoc/select.mp3",
+        "duration": 4.4,
+        "sha256": "7d7e9a69ddda05ca9fc0a4746ec55d988a8d8ae18433f5b8cbe8edc1b70ff6dd"
+      },
+      {
+        "event": "intro",
+        "text": "My resolve cannot be conquered.",
+        "file": "vox-magna-assets/Cuauhtemoc/intro.mp3",
+        "duration": 4.55,
+        "sha256": "c51e67252a6cff12e550b228a0c9c9c452588a6bf1a0d31e81f9dc832fb46e59"
+      },
+      {
+        "event": "rival_1",
+        "text": "Tezcatlipoca, the eagle fears no mirror.",
+        "file": "vox-magna-assets/Cuauhtemoc/rival_1.mp3",
+        "duration": 4.65,
+        "sha256": "03fbe18fbe07f9ff965289e29018a5339633bd5b1a61ae2797c6dcdd66c2c0a9",
+        "opponent": 35
+      },
+      {
+        "event": "rival_2",
+        "text": "Topiltzin, your wisdom will endure.",
+        "file": "vox-magna-assets/Cuauhtemoc/rival_2.mp3",
+        "duration": 4.15,
+        "sha256": "8d2c4cdfe55ce1a058b200270b6cbdf67c5970999504d20f70f42b837fbd3b01",
+        "opponent": 33
+      },
+      {
+        "event": "light_attack",
+        "text": "Stand!",
+        "file": "vox-magna-assets/Cuauhtemoc/light_attack.mp3",
+        "duration": 1.0,
+        "sha256": "6810ddb94d792a2dcd7d1223de34e05514da35eb52249cae97b3a730478587c5"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Eagle strike!",
+        "file": "vox-magna-assets/Cuauhtemoc/heavy_attack.mp3",
+        "duration": 4.5,
+        "sha256": "a4fa1b0eb0047dca3e6e67662a0b2771e68b8cfaa8a2d7f467bf79eb41f97341"
+      },
+      {
+        "event": "guard",
+        "text": "Hold firm!",
+        "file": "vox-magna-assets/Cuauhtemoc/guard.mp3",
+        "duration": 0.85,
+        "sha256": "97dabf1f592b139751a0529ab66728d53a8fee9daae7704067b68b76b2872d27"
+      },
+      {
+        "event": "hurt",
+        "text": "Gah!",
+        "file": "vox-magna-assets/Cuauhtemoc/hurt.mp3",
+        "duration": 4.4,
+        "sha256": "05ad24fe7c9ac1cb03e1c787bea2c5eccace656177377f7ab27f13d2de5d63f4"
+      },
+      {
+        "event": "special",
+        "text": "Eagle resolve!",
+        "file": "vox-magna-assets/Cuauhtemoc/special.mp3",
+        "duration": 1.5,
+        "sha256": "abb7a73b5e2c35d734a081ee762633192884233f98e77700665b01d318263302"
+      },
+      {
+        "event": "ultimate",
+        "text": "EAGLE OF THE LAKE! Rise above the waters!",
+        "file": "vox-magna-assets/Cuauhtemoc/ultimate.mp3",
+        "duration": 4.3,
+        "sha256": "d45e8e0a2cb5531e5c97ec6d551586585f3a8e5cc380a260010925de9a3d9d93"
+      },
+      {
+        "event": "victory",
+        "text": "The eagle still rises.",
+        "file": "vox-magna-assets/Cuauhtemoc/victory.mp3",
+        "duration": 2.15,
+        "sha256": "cf7c44111132afdc104e34373ed3e63692041b9055f7f0d0c00ee99c383f70b8"
+      },
+      {
+        "event": "defeat",
+        "text": "My spirit will not bow.",
+        "file": "vox-magna-assets/Cuauhtemoc/defeat.mp3",
+        "duration": 4.15,
+        "sha256": "8c0dc88276762a4adc02aa5a9fa39f39f4038b64767fd2530e26fa57b696e280"
+      }
+    ],
+    "33": [
+      {
+        "event": "select",
+        "text": "Let wisdom guide the blade.",
+        "file": "vox-magna-assets/Topiltzin/select.mp3",
+        "duration": 4.9,
+        "sha256": "a6b3508bf77ff916a5a588ea91aeb8db256a1609e0413f0b31b0c07afa74d572"
+      },
+      {
+        "event": "intro",
+        "text": "Learn before you challenge.",
+        "file": "vox-magna-assets/Topiltzin/intro.mp3",
+        "duration": 4.6,
+        "sha256": "9acc0ada84fb67f8e5bfb1abec892984124d2e22ecfab1ecb45bad79043631c4"
+      },
+      {
+        "event": "rival_1",
+        "text": "Quetzalcoatl, let wisdom guide the winds.",
+        "file": "vox-magna-assets/Topiltzin/rival_1.mp3",
+        "duration": 4.2,
+        "sha256": "b0054b506a71bcd600e15517c0e368345c6167e2ff087474365514e0e1fab411",
+        "opponent": 34
+      },
+      {
+        "event": "rival_2",
+        "text": "Tezcatlipoca, your mirror cannot hide truth.",
+        "file": "vox-magna-assets/Topiltzin/rival_2.mp3",
+        "duration": 4.6,
+        "sha256": "e7e9c8c265426a287b91563bb2fbdda077b36b382504f033ede5aeba08ab0477",
+        "opponent": 35
+      },
+      {
+        "event": "light_attack",
+        "text": "Wind!",
+        "file": "vox-magna-assets/Topiltzin/light_attack.mp3",
+        "duration": 4.8,
+        "sha256": "49e1cbcfd750f7537c21b62ad0c2ddfb4f90ff1bcebd275cd813ba105e96a813"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Knowledge prevails!",
+        "file": "vox-magna-assets/Topiltzin/heavy_attack.mp3",
+        "duration": 4.35,
+        "sha256": "e471ca43e84f37806f377fad13d10474c41b0b78800a5a56ee292bebda0dbc4c"
+      },
+      {
+        "event": "guard",
+        "text": "Be still.",
+        "file": "vox-magna-assets/Topiltzin/guard.mp3",
+        "duration": 5.0,
+        "sha256": "66461216ddd15dba93f77597869bbd7ea3bb457b05d269ca229b543ffe289308"
+      },
+      {
+        "event": "hurt",
+        "text": "Ah!",
+        "file": "vox-magna-assets/Topiltzin/hurt.mp3",
+        "duration": 4.35,
+        "sha256": "e26157dd7fd7c57008c8997cfff8a5b50bc58029bc04dd066330cb8071052791"
+      },
+      {
+        "event": "special",
+        "text": "Feathered ward!",
+        "file": "vox-magna-assets/Topiltzin/special.mp3",
+        "duration": 3.75,
+        "sha256": "fef9ebf1be93d24d75f5bc5cd97bbf2020479395d40d73a7395f43a23e7080f2"
+      },
+      {
+        "event": "ultimate",
+        "text": "FEATHERED SANCTUARY! Awaken the sacred winds!",
+        "file": "vox-magna-assets/Topiltzin/ultimate.mp3",
+        "duration": 4.25,
+        "sha256": "5b81a0d05a0e4f875db77346cac1062a22492819c1635001627f46825f420016"
+      },
+      {
+        "event": "victory",
+        "text": "Let knowledge outlast us.",
+        "file": "vox-magna-assets/Topiltzin/victory.mp3",
+        "duration": 4.1,
+        "sha256": "33c20776496f4abe80a89d6aac3359854717335c8df3f89895d75eb22127775c"
+      },
+      {
+        "event": "defeat",
+        "text": "The lesson remains.",
+        "file": "vox-magna-assets/Topiltzin/defeat.mp3",
+        "duration": 3.5,
+        "sha256": "84e3f92ddcbf4b127fac56022b7981ace687391befb9a930df2c0ba7d76fb2f0"
+      }
+    ],
+    "35": [
+      {
+        "event": "select",
+        "text": "Can you trust your reflection?",
+        "file": "vox-magna-assets/Tezcatlipoca/select.mp3",
+        "duration": 4.75,
+        "sha256": "b94c52b7cf90db6730c35a5991d2fc8522569014084cdc8d8b8378fb424a7d4a"
+      },
+      {
+        "event": "intro",
+        "text": "Can you face your reflection?",
+        "file": "vox-magna-assets/Tezcatlipoca/intro.mp3",
+        "duration": 4.6,
+        "sha256": "9ecf0c1e500ff69163160d4e37a10261f6374982f4755330a12c7e06d1b3edff"
+      },
+      {
+        "event": "rival_1",
+        "text": "Topiltzin, look closer at your certainty.",
+        "file": "vox-magna-assets/Tezcatlipoca/rival_1.mp3",
+        "duration": 4.6,
+        "sha256": "8e1ce68b1594f9dfebec935d444c64b0abcebb667998834702c5012146b443ec",
+        "opponent": 33
+      },
+      {
+        "event": "rival_2",
+        "text": "Cuauhtemoc, does your eagle see the night?",
+        "file": "vox-magna-assets/Tezcatlipoca/rival_2.mp3",
+        "duration": 4.4,
+        "sha256": "71a5e0168df7807bfe1a264e8f1f9753ad163d068a361adb88eb8c4e5981db02",
+        "opponent": 32
+      },
+      {
+        "event": "light_attack",
+        "text": "Look!",
+        "file": "vox-magna-assets/Tezcatlipoca/light_attack.mp3",
+        "duration": 0.95,
+        "sha256": "941eaa1790edef73c2fab44a0c3456e353bd529d9cab0dd4196b2dff0e11f827"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Shatter!",
+        "file": "vox-magna-assets/Tezcatlipoca/heavy_attack.mp3",
+        "duration": 1.6,
+        "sha256": "f9a7f7698d0deb412e7187c7717af16c068e03ed7339dd46514127dc0c3f9466"
+      },
+      {
+        "event": "guard",
+        "text": "Not real.",
+        "file": "vox-magna-assets/Tezcatlipoca/guard.mp3",
+        "duration": 1.8,
+        "sha256": "f2c6a9bf2e2360fb0bba1d60dcbc634e4d312320925f00ec2a393c09e078b1c3"
+      },
+      {
+        "event": "hurt",
+        "text": "Ah!",
+        "file": "vox-magna-assets/Tezcatlipoca/hurt.mp3",
+        "duration": 1.85,
+        "sha256": "8bddd7816e297fc5574c0b19a672b62dd650b47713c470e12cb8fc44888073e5"
+      },
+      {
+        "event": "special",
+        "text": "Obsidian mirror!",
+        "file": "vox-magna-assets/Tezcatlipoca/special.mp3",
+        "duration": 2.5,
+        "sha256": "2f2b49a6f4c67fec3028d1ece72a2708c682d6277ede8b7e063d7d67002f6e01"
+      },
+      {
+        "event": "ultimate",
+        "text": "OBSIDIAN ECLIPSE! Let the mirror swallow light!",
+        "file": "vox-magna-assets/Tezcatlipoca/ultimate.mp3",
+        "duration": 4.75,
+        "sha256": "54319e8e5b75e2f07836306c1fcd09b88ef046cb364c15a84fb0f5689b3eaacc"
+      },
+      {
+        "event": "victory",
+        "text": "The mirror remembers.",
+        "file": "vox-magna-assets/Tezcatlipoca/victory.mp3",
+        "duration": 1.7,
+        "sha256": "084a48124b1913fe519563ad265ec68d98074b575d1b4272f901b7c4853530a6"
+      },
+      {
+        "event": "defeat",
+        "text": "Even smoke will rise again.",
+        "file": "vox-magna-assets/Tezcatlipoca/defeat.mp3",
+        "duration": 4.4,
+        "sha256": "bf3bfe833d23a02d709ad4d5967642a37d99be78cbfed4de95c12a1da89812a0"
+      }
+    ]
+  },
+  "reserve": {
+    "Thor": [
+      {
+        "event": "select",
+        "text": "Where is my hammer?",
+        "file": "vox-magna-assets/Thor/select.mp3",
+        "duration": 4.6,
+        "sha256": "6bf60c9b5ed313b1297849fa567eec31a3e618f804d44e7d1fb72fdf7333c43b"
+      },
+      {
+        "event": "intro",
+        "text": "Come then, let thunder answer!",
+        "file": "vox-magna-assets/Thor/intro.mp3",
+        "duration": 4.55,
+        "sha256": "fcc0611183a8b3dfdc40b54388faa29e663edfe45038a67ba39518ebd2607f17"
+      },
+      {
+        "event": "rival_1",
+        "text": "Allfather, lend me your wisdom.",
+        "file": "vox-magna-assets/Thor/rival_1.mp3",
+        "duration": 4.45,
+        "sha256": "330346722ba8782270be3075ca8e9b9fc093b007962f6949cd66db04e9ae5ce6"
+      },
+      {
+        "event": "rival_2",
+        "text": "Wukong, your staff against my hammer!",
+        "file": "vox-magna-assets/Thor/rival_2.mp3",
+        "duration": 4.55,
+        "sha256": "9640d60f572befb0514f2b021750342c2ab061a7f1b45f41bac99f94c637ef7d"
+      },
+      {
+        "event": "light_attack",
+        "text": "Ha!",
+        "file": "vox-magna-assets/Thor/light_attack.mp3",
+        "duration": 4.2,
+        "sha256": "3d5d01a2b3e1fa05108a54ade84e48e3fa2a1f30eda4bfa133de786c9affd8cd"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Thunder!",
+        "file": "vox-magna-assets/Thor/heavy_attack.mp3",
+        "duration": 1.1,
+        "sha256": "880d5550acfe6c6d8e5deb7d6a69f47af5dc08d8cb30f6fdd7b125c117880e36"
+      },
+      {
+        "event": "guard",
+        "text": "Stand fast!",
+        "file": "vox-magna-assets/Thor/guard.mp3",
+        "duration": 1.35,
+        "sha256": "7f3564151af36f38c9e65d94014ea206c8bc75993dfe83babfd37c8724eef17e"
+      },
+      {
+        "event": "hurt",
+        "text": "Gah!",
+        "file": "vox-magna-assets/Thor/hurt.mp3",
+        "duration": 3.0,
+        "sha256": "cd071120cea74a63c144b82d4cd4a097bf962e2ee679d24720537b397df748a4"
+      },
+      {
+        "event": "special",
+        "text": "Mjolnir!",
+        "file": "vox-magna-assets/Thor/special.mp3",
+        "duration": 1.35,
+        "sha256": "91b10c655b6f1970a62421780d82687edfff72b0460a200e8eda993744910b54"
+      },
+      {
+        "event": "ultimate",
+        "text": "THUNDER OF ASGARD! Let the skies split!",
+        "file": "vox-magna-assets/Thor/ultimate.mp3",
+        "duration": 4.25,
+        "sha256": "08560c8eddb351c7d8623778689996cd04de5098138ec2307cb598c00537d6ca"
+      },
+      {
+        "event": "victory",
+        "text": "Another toast to victory!",
+        "file": "vox-magna-assets/Thor/victory.mp3",
+        "duration": 2.85,
+        "sha256": "0ecc512e93723cf05ae0edf34634782f0f3f80679910426a08849fe99dd5c0d9"
+      },
+      {
+        "event": "defeat",
+        "text": "Thunder will return.",
+        "file": "vox-magna-assets/Thor/defeat.mp3",
+        "duration": 4.05,
+        "sha256": "f741f25de61f39c1e9022ee9071c40b6f3161f6b2a29f56a8508843e0b3848d3"
+      }
+    ],
+    "Shiva": [
+      {
+        "event": "select",
+        "text": "All things move in balance.",
+        "file": "vox-magna-assets/Shiva/select.mp3",
+        "duration": 4.7,
+        "sha256": "4145c5c6a555f4efceb3177027f1b361527fa5913acb8ac17ced8eeb5286297b"
+      },
+      {
+        "event": "intro",
+        "text": "Let the cosmic dance begin.",
+        "file": "vox-magna-assets/Shiva/intro.mp3",
+        "duration": 4.85,
+        "sha256": "535fc2df423fd2af1c8538353c11089afa9361843a4b9cfcdaa4da572e3f0151"
+      },
+      {
+        "event": "rival_1",
+        "text": "Mighty warrior, quiet your pride.",
+        "file": "vox-magna-assets/Shiva/rival_1.mp3",
+        "duration": 4.85,
+        "sha256": "125d4ad17716fd9a126cd093beb9e7b30e0306fc703769cf81115a5a315dfb03"
+      },
+      {
+        "event": "rival_2",
+        "text": "The dance continues, even in conflict.",
+        "file": "vox-magna-assets/Shiva/rival_2.mp3",
+        "duration": 4.7,
+        "sha256": "a4c1c13a3f2f226d6d169307fba834aa5e5a05b02772e5d79717e839e1c17958"
+      },
+      {
+        "event": "light_attack",
+        "text": "Move!",
+        "file": "vox-magna-assets/Shiva/light_attack.mp3",
+        "duration": 4.45,
+        "sha256": "4abc13442589ac0bc958ccdcf60c98806ad23977bdff834993d47ac597ea4267"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "Be still!",
+        "file": "vox-magna-assets/Shiva/heavy_attack.mp3",
+        "duration": 4.45,
+        "sha256": "d77d0857278e2797a7715907b460ad90ebbee612815d9e86f147a89f1a273909"
+      },
+      {
+        "event": "guard",
+        "text": "Balance.",
+        "file": "vox-magna-assets/Shiva/guard.mp3",
+        "duration": 3.1,
+        "sha256": "3f831c617f7a3b8883573053ab4a02b57f02e3db03d4e13fd1fd545bc63ea4ca"
+      },
+      {
+        "event": "hurt",
+        "text": "Ah!",
+        "file": "vox-magna-assets/Shiva/hurt.mp3",
+        "duration": 4.55,
+        "sha256": "d56ceee44f63f210e7c5d5e216cf514c13ebcef6816ba74c8ddd9f2e00e70cfa"
+      },
+      {
+        "event": "special",
+        "text": "Cosmic dance!",
+        "file": "vox-magna-assets/Shiva/special.mp3",
+        "duration": 4.7,
+        "sha256": "b94b3cbb28e54ca6ae882829dabfdf840daa82b24b79a400b91f536f8a1e7dae"
+      },
+      {
+        "event": "ultimate",
+        "text": "TANDAVA! Let the heavens turn!",
+        "file": "vox-magna-assets/Shiva/ultimate.mp3",
+        "duration": 4.7,
+        "sha256": "701d29031c7008cccfc12458061150820366beb988986d567b4a0c1d7102af52"
+      },
+      {
+        "event": "victory",
+        "text": "Balance is restored.",
+        "file": "vox-magna-assets/Shiva/victory.mp3",
+        "duration": 4.0,
+        "sha256": "a72d02485e89cbff1beb908fb0a3b084a21e304164226a5bd8b2b77c923e1bcf"
+      },
+      {
+        "event": "defeat",
+        "text": "The cycle continues.",
+        "file": "vox-magna-assets/Shiva/defeat.mp3",
+        "duration": 4.65,
+        "sha256": "39eb6c11f0923a1114ced4df9de4c1c551792c8e5f15baf51d98eaa8c7b3ceb3"
+      }
+    ],
+    "Anubis": [
+      {
+        "event": "select",
+        "text": "The scales await.",
+        "file": "vox-magna-assets/Anubis/select.mp3",
+        "duration": 4.8,
+        "sha256": "aa164dc7755ff95a81e1873e648677d3679bf7d19b6fe91703fcbd6921f78946"
+      },
+      {
+        "event": "intro",
+        "text": "No heart escapes the weighing.",
+        "file": "vox-magna-assets/Anubis/intro.mp3",
+        "duration": 5.15,
+        "sha256": "a1f664df9a2c7670e72280dd27d23c81ed1539138add6fcc00130e114e6fb42e"
+      },
+      {
+        "event": "rival_1",
+        "text": "Solar one, witness the balance.",
+        "file": "vox-magna-assets/Anubis/rival_1.mp3",
+        "duration": 4.85,
+        "sha256": "88f47d5367d35809a475660b240f90df095ccbffcc46d802e98ca96459216bed"
+      },
+      {
+        "event": "rival_2",
+        "text": "Your deeds shall be weighed.",
+        "file": "vox-magna-assets/Anubis/rival_2.mp3",
+        "duration": 5.1,
+        "sha256": "1e73955eb8d625949cdd4d875754aafda80a29c43e51d389fc02d49b0a05278f"
+      },
+      {
+        "event": "light_attack",
+        "text": "Judge!",
+        "file": "vox-magna-assets/Anubis/light_attack.mp3",
+        "duration": 1.1,
+        "sha256": "79b0bfdc7524608c3f3826bd4e29b662058fdc04227c47aaba0474789f576230"
+      },
+      {
+        "event": "heavy_attack",
+        "text": "The scales turn!",
+        "file": "vox-magna-assets/Anubis/heavy_attack.mp3",
+        "duration": 3.05,
+        "sha256": "b050c8e0d737f076957b391f5903d78db37ff45297c2dd66d1e46ff40149ba9e"
+      },
+      {
+        "event": "guard",
+        "text": "Steady.",
+        "file": "vox-magna-assets/Anubis/guard.mp3",
+        "duration": 1.0,
+        "sha256": "846f42274d2a5383af7372daba2dfde11e0f2faafe99959a71127382a2e75c7d"
+      },
+      {
+        "event": "hurt",
+        "text": "Ah!",
+        "file": "vox-magna-assets/Anubis/hurt.mp3",
+        "duration": 1.9,
+        "sha256": "189b31e14293da93c21c6ef12f15c600a5e17eab94956e46896954afa7fdee52"
+      },
+      {
+        "event": "special",
+        "text": "Weigh the heart!",
+        "file": "vox-magna-assets/Anubis/special.mp3",
+        "duration": 1.8,
+        "sha256": "39590931f537e65c584eec3a7eaed09e826f8c103e009d466a24d404e1f2670c"
+      },
+      {
+        "event": "ultimate",
+        "text": "SCALES OF THE DUAT! Let justice awaken!",
+        "file": "vox-magna-assets/Anubis/ultimate.mp3",
+        "duration": 4.6,
+        "sha256": "fb60983ed2c4d40a828fd79fa2575e37785577f25f5fc04f687a4a1562eadc41"
+      },
+      {
+        "event": "victory",
+        "text": "The balance is restored.",
+        "file": "vox-magna-assets/Anubis/victory.mp3",
+        "duration": 2.6,
+        "sha256": "3c6ab4ba29d0f278ae243642b10eede8957dead1dc5c03f01cdb4fc8a28c589f"
+      },
+      {
+        "event": "defeat",
+        "text": "The scales will wait.",
+        "file": "vox-magna-assets/Anubis/defeat.mp3",
+        "duration": 4.9,
+        "sha256": "7a93410096bd20db80c83b46d151eda2007b1b9f838bc5912fc095832877a07d"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "name": "Epona",
+      "source": "existing approved identity bank",
+      "cues": 12
+    },
+    {
+      "name": "Odin",
+      "source": "existing approved identity bank",
+      "cues": 12
+    },
+    {
+      "name": "Ahriman",
+      "source": "existing approved identity bank",
+      "cues": 12
+    },
+    {
+      "name": "Sun-Wukong",
+      "source": "existing approved identity bank",
+      "cues": 12
+    },
+    {
+      "name": "Athena",
+      "source": "existing approved identity bank",
+      "cues": 12
+    },
+    {
+      "name": "Cu-Chulainn",
+      "source": "existing approved identity bank",
+      "cues": 12
+    },
+    {
+      "name": "Boudica",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": []
+    },
+    {
+      "name": "Cernunnos",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": []
+    },
+    {
+      "name": "Sargon",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": []
+    },
+    {
+      "name": "Ishtar",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": []
+    },
+    {
+      "name": "Setne-Khamwas",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": []
+    },
+    {
+      "name": "Leonidas",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": []
+    },
+    {
+      "name": "Heracles",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": []
+    },
+    {
+      "name": "Apollo",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": []
+    },
+    {
+      "name": "Erik-the-Red",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": []
+    },
+    {
+      "name": "Sigurd",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": []
+    },
+    {
+      "name": "Rostam",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": []
+    },
+    {
+      "name": "Mithra",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": []
+    },
+    {
+      "name": "Chandragupta",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": [
+        "special",
+        "ultimate"
+      ]
+    },
+    {
+      "name": "Arjuna",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": []
+    },
+    {
+      "name": "Qin-Shi-Huang",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": []
+    },
+    {
+      "name": "Xihe",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": [
+        "defeat"
+      ]
+    },
+    {
+      "name": "Nezha",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": []
+    },
+    {
+      "name": "Cuauhtemoc",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": []
+    },
+    {
+      "name": "Topiltzin",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": []
+    },
+    {
+      "name": "Tezcatlipoca",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": []
+    },
+    {
+      "name": "Thor",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": []
+    },
+    {
+      "name": "Shiva",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": []
+    },
+    {
+      "name": "Anubis",
+      "source": "approved audition expansion",
+      "cues": 12,
+      "edge_activity": []
+    }
+  ],
+  "note": "Fictional English lines. Timed cue isolation and technical validation; not verified by ear. Reserve voices not added to playable roster."
+}

@@ -1,0 +1,28 @@
+/* Clean, widescreen chronicle interface; uses existing game typography and controls. */
+#chronicleScreen{max-width:1600px;margin:0 auto;padding:clamp(12px,2vw,34px);color:#edddbc}
+.chronicle-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}
+.chronicle-head h1{font:700 clamp(22px,3vw,42px) Georgia,serif;margin:0;color:#f4d58f}
+#chronicleOptions,.vivens-options{display:flex;gap:12px;flex-wrap:wrap;align-items:center;background:#151c25;border:1px solid #82674d;padding:12px;margin:12px 0}
+#chronicleOptions label,.vivens-options label{display:flex;gap:8px;align-items:center;font-size:13px;flex-wrap:wrap}
+#chronicleOptions select,.vivens-options select{color:#f9e7c2;background:#202330;border:1px solid #8d7650;padding:8px;max-width:100%}
+.chronicle-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(340px,1fr);gap:18px}
+#chapterArt{min-height:360px;aspect-ratio:2/1;position:relative;align-self:start;background-size:100% 300%;background-repeat:no-repeat;border:1px solid #a58b63;overflow:hidden;box-shadow:0 16px 40px #0007}
+#chapterArt:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#05070ca0,transparent 50%);pointer-events:none}
+#chapterPortrait{position:absolute;bottom:4%;left:50%;transform:translateX(-50%);height:72%;max-width:60%;object-fit:contain;filter:drop-shadow(0 12px 9px #000b);image-rendering:pixelated;z-index:1}
+#chapterArt.galleryLocked{filter:grayscale(1) brightness(.35)}
+.chapter-copy{padding:clamp(14px,1.7vw,26px);background:#151b25;border:1px solid #9a7d5b;box-shadow:0 10px 40px #0005}
+.chapter-copy h2{font:700 clamp(25px,3vw,40px) Georgia,serif;color:#f3cc80;margin:0 0 14px}
+.chapter-copy p{line-height:1.6;color:#ddd0ba;margin:0 0 15px}
+#chapterRoute{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:15px 0}
+.chron-bout{display:flex;flex-direction:column;gap:4px;background:#222a35;border-left:3px solid #b7a074;padding:8px;min-width:0}
+.chron-bout strong{font-size:13px}.chron-bout small{font-size:10px;color:#b9a78b}
+#chronicleStats{white-space:pre-line;line-height:1.6;font-size:13px;color:#d7c49a;padding:12px 0;border-top:1px solid #514b42;margin-top:12px}
+.chapter-buttons{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+#chronicleBadge{position:absolute;z-index:5;left:50%;top:17%;transform:translateX(-50%);max-width:70%;text-align:center;font-size:clamp(10px,1.1vw,16px);color:#f6d991;background:#111a23d0;border:1px solid #ad8c53;padding:6px 14px;pointer-events:none}
+.title-menu{max-height:55vh;overflow:auto;scrollbar-width:thin}
+[hidden]{display:none!important}
+@media(max-width:800px){.chronicle-grid{grid-template-columns:1fr}#chapterArt{min-height:210px}.chronicle-head{flex-wrap:wrap}.chronicle-head h1{order:-1;width:100%;text-align:center}#chapterRoute{grid-template-columns:1fr 1fr}#chronicleBadge{top:20%}.title-menu{max-height:56vh}}
+/* Prevent aspect-ratio intrinsic sizing from overflowing the grid at 1280px or zoom. */
+#chapterArt{width:100%;min-width:0;min-height:0;box-sizing:border-box}
+.chapter-copy{min-width:0;position:relative;z-index:2}
+.vivens-stage-preview{width:100%;aspect-ratio:2/1;background-size:100% 300%;background-repeat:no-repeat;border-radius:2px}

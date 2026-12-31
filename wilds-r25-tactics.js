@@ -1,0 +1,42 @@
+'use strict';
+// Fictional combat design profiles, not statements about historical fighting behavior.
+// name, description, cadence, guard, dodge, leap, throw, heavy, special, power, range, retreat, counter
+const TACTIC_ROWS=[
+['Chariot assault','Charges and follows heavy blows with a chariot rush.',.78,.16,.16,.06,.13,.39,.82,.20,210,.04,.10],
+['Hound frenzy','Persistent spear pressure; fast follow-ups and crushing thrusts.',.64,.08,.13,.10,.09,.28,.70,.24,225,.02,.05],
+['Woodland ward','Sets traps, controls approaches and guards when cornered.',1.13,.40,.14,.04,.08,.16,.87,.32,265,.35,.18],
+['Galloping spirit','Mobile hit-and-run strikes, dashes and swift recovery.',.76,.15,.60,.14,.08,.13,.72,.24,200,.34,.04],
+['Akkadian formation','Uses armour to hold ground, then advances with measured strikes.',1.02,.53,.08,.02,.16,.27,.67,.32,205,.06,.28],
+['Lion grappler','Closes immediately, throws guarded opponents and crushes them.',.91,.18,.08,.03,.82,.37,.75,.26,158,.01,.07],
+['Storm sovereign','Targets the opponent with thunder and saves power for divine attacks.',1.04,.29,.12,.03,.06,.24,.86,.48,470,.19,.13],
+['Evening star','Leaping attacks, aerial pressure and evasive recoveries.',.80,.17,.36,.72,.10,.17,.70,.18,220,.20,.05],
+['Royal chariot','Alternates sweeping strikes and decisive forward charges.',.87,.24,.12,.03,.19,.32,.77,.19,240,.05,.18],
+['Scroll ward','Waits for openings, casts delayed wards and preserves distance with meter.',1.20,.46,.18,.03,.05,.12,.92,.42,270,.44,.19],
+['Solar judgment','Uses long-range solar bolts then advances when meter is exhausted.',1.00,.26,.19,.02,.05,.21,.95,.40,550,.42,.10],
+['Lioness maul','Relentless close pressure, light chains and rapid fury attacks.',.59,.06,.16,.10,.11,.16,.88,.19,156,.01,.03],
+['Bronze wall','Plants a shield counter, blocks threats and punishes recovery.',1.04,.75,.04,.02,.24,.36,.81,.20,179,.01,.95],
+['Labours of strength','Hunts throws and heavy hits, especially against guarded enemies.',.98,.23,.07,.03,.90,.45,.80,.31,154,.01,.09],
+['Sun arrow','Precision shots, deliberate spacing, fast counterattack if approached.',1.07,.26,.32,.03,.06,.14,.93,.22,565,.49,.10],
+['Aegis reversal','Reads windups, parries, counters and retaliates with controlled spear strikes.',.98,.82,.10,.04,.25,.25,.78,.32,192,.09,.99],
+['Red axe','Aggressive axe pressure and repeated fury attacks, rarely retreats.',.67,.10,.10,.04,.26,.47,.79,.22,175,.02,.06],
+['Dragon slayer','Measured blade reach, heavy punishment and pursuing lance strikes.',.89,.38,.12,.04,.15,.44,.70,.27,250,.05,.35],
+['Raven passage','Uses deceptive warp attacks, tactical guards and well-timed punishments.',1.08,.41,.38,.09,.09,.20,.91,.46,350,.23,.34],
+['Falcon charm','Mobile orb casting, avoids a committed attack and returns fire.',.95,.19,.57,.20,.07,.14,.88,.41,470,.48,.08],
+['Royal standard','Armoured advancement, controlled guard and supporting power.',1.11,.60,.10,.02,.17,.24,.77,.32,200,.07,.38],
+['Champion’s hammer','Slow, punishing grapple and hammer-oriented heavy attacks.',1.05,.23,.06,.02,.73,.56,.78,.26,168,.01,.10],
+['Radiant oath','Defensive solar zoning and measured covenant power usage.',1.16,.54,.11,.03,.08,.20,.86,.44,465,.36,.36],
+['Shadow passage','Warps unexpectedly and dodges threats before a counterstrike.',.83,.22,.69,.08,.15,.23,.92,.29,315,.32,.24],
+['Elephant guard','Disciplined formation fighter using armour, throw and heavy pressure.',1.15,.63,.06,.01,.26,.35,.76,.34,186,.04,.42],
+['Gandiva volley','Precise long-range volleys; quick pursuit whenever meter is low.',.93,.29,.29,.03,.07,.11,.96,.23,570,.42,.19],
+['Lion’s resolve','Weapon mastery: varied strikes, strong lance reach and assertive counters.',.75,.36,.13,.08,.17,.32,.83,.36,242,.04,.35],
+['Thunderbolt','Aggressive targeted lightning, then closes for crushing hits.',.92,.20,.13,.04,.08,.35,.95,.39,470,.16,.12],
+['Terracotta line','Places positional traps and punishes advances with a measured defence.',1.20,.52,.08,.02,.19,.26,.90,.36,285,.29,.40],
+['Cloud staff','Acrobatic jump attacks, tricky dodges and quick staff combos.',.62,.13,.55,.88,.08,.20,.72,.17,207,.15,.06],
+['Golden dawn','Patient orb zoning with protective, measured radiant powers.',1.23,.42,.20,.05,.04,.14,.96,.47,515,.44,.20],
+['Wind-fire wheels','Fast movement, leaping spear attacks and tireless pursuit.',.60,.11,.46,.53,.10,.19,.81,.19,192,.11,.05],
+['Eagle resolve','Resilient guard and counters, then forceful close punishment.',1.10,.68,.08,.03,.34,.31,.78,.25,175,.04,.88],
+['Feathered ward','Ritual trap placement and patient defence that transitions to attack.',1.22,.50,.14,.04,.06,.18,.94,.42,272,.40,.28],
+['Feathered gale','Aerial wind pressure, aerial attacks and quick evasive maneuvers.',.78,.19,.40,.61,.13,.25,.75,.38,215,.18,.09],
+['Obsidian mirror','Evasive warp feints, fast retaliation and deceptive power.',.77,.28,.67,.10,.16,.22,.94,.38,335,.31,.25]
+];
+const TACTICS=TACTIC_ROWS.map(([name,description,cadence,guard,dodge,leap,grapple,heavy,special,power,range,retreat,counter],id)=>({id,name,description,cadence,guard,dodge,leap,grapple,heavy,special,power,range,retreat,counter}));
